@@ -1,0 +1,1688 @@
+{
+ "from": "index.html",
+ "tables": {
+  "HOTSPOTS": [
+   {
+    "panel": "pLondon",
+    "x": 12,
+    "y": 44,
+    "w": 14,
+    "h": 32,
+    "name": "The girl at the window",
+    "t": "A girl watches you from the window over the stall, counting the coins in her hand. When you look up she goes inside, and does not come back. In London, a face seen twice is a business.",
+    "tZh": "一個女孩在攤檔上方的窗戶望住你，手裏數着銅錢。你一抬頭她就退回屋裏，不再出來。在倫敦，一張見過兩面的臉就是一段生意。"
+   },
+   {
+    "panel": "pLondon",
+    "x": 50,
+    "y": 24,
+    "w": 24,
+    "h": 46,
+    "name": "The pedlar with the rat-traps",
+    "t": "The pedlar turns his trays of rat-traps over with a professional's boredom. 'Two for a penny, sir — and the Emperor's palace buys a hundred.' He has never been to China. He has priced it.",
+    "tZh": "賣鼠籠的小販用老手人的百悶翻動他的托盤。「兩個一便士，先生——皇帝嘅宮也買一百個。」他從未去過中國，但他已經為中國開好價。",
+    "effect": {
+     "face": 3
+    }
+   },
+   {
+    "panel": "pLondon",
+    "x": 29,
+    "y": 64,
+    "w": 21,
+    "h": 20,
+    "name": "The dog",
+    "t": "The dog in the road is the only creature in the print who is not selling anything. He has read the street and he agrees with it: go north, and keep your hat on.",
+    "tZh": "街上那條狗，是整幅畫裏唯一不賣東西的生口。他看完了這條街，並且同意它：北上吧，帽子戴好。",
+    "secret": "theDogsBone"
+   },
+   {
+    "panel": "pEIC",
+    "x": 44,
+    "y": 38,
+    "w": 26,
+    "h": 22,
+    "name": "Nine directors in powdered wigs",
+    "t": "Nine directors, and every one of them looking at the same thing: your trunk. They are not deciding whether to help you. They are deciding which of them will be blamed if you are seen on the Indiaman.",
+    "tZh": "九位董事，人人望住同一樣東西：你的箱子。他們不是 deciding 幫不幫你，是在決定：如果在印度號上見到你，該由哪一位背責。",
+    "effect": {
+     "face": 2
+    }
+   },
+   {
+    "panel": "pEIC",
+    "x": 70,
+    "y": 55,
+    "w": 16,
+    "h": 20,
+    "name": "The cart at the door",
+    "t": "A dray with a nailed-down lid, waiting for a hand that will pay. Everything you own is in carts like this one, and every cart needs a name on a paper.",
+    "tZh": "門口一輛釘死蓋板的貨車，等一隻肯付錢的手。你所有家當都裝在這樣的車裡，而每一輛車都需要一個名字寫在紙上。"
+   },
+   {
+    "panel": "pShip",
+    "x": 26,
+    "y": 26,
+    "w": 44,
+    "h": 44,
+    "name": "The Hindostan",
+    "t": "The Hindostan is Macartney's flagship, and she is riding at anchor with the embassy's crates on her deck. Every plank of her is a decision somebody in London made about you.",
+    "tZh": "Hindostan 號是馬戛爾尼的旗艦，此刻帶着使團的貨箱泊在錨地。她的每一條木板，都是倫敦有人替你作過的一個決定。"
+   },
+   {
+    "panel": "pTent",
+    "x": 38,
+    "y": 5,
+    "w": 22,
+    "h": 16,
+    "name": "The Emperor's face",
+    "t": "Eighty-one years old, and the eyes are quick. This is the face the whole of your two years of travel has been pointed at — and it is smaller and more tired than the portraits let on.",
+    "tZh": "八十一歲，眼神卻快。這就是你兩年路程所指向的那張臉——比肖像上所說的，更小，也更累。",
+    "effect": {
+     "favor": 2
+    }
+   },
+   {
+    "panel": "pYamen",
+    "x": 40,
+    "y": 26,
+    "w": 20,
+    "h": 30,
+    "name": "The cushion that is not sat on",
+    "t": "A cushion waits where the Viceroy does not sit. The room has been arranged for a visitor who has not come, and everybody in the hall knows it is not for you.",
+    "tZh": "一張空墊放在總督沒有坐過的位置上。這廳是為一位未到的客人佈置的，而全廳都知道那個位置不是為你而留。"
+   }
+  ],
+  "SECRETS": [
+   {
+    "id": "emperorFirst",
+    "t": "Make the Emperor speak first",
+    "zh": "讓皇帝先開口",
+    "how": "At the audience, say nothing and wait for him to question England.",
+    "howZh": "御前初對時不語，等皇帝先問英吉利。"
+   },
+   {
+    "id": "refuseBow",
+    "t": "Bow, but do not strike your head",
+    "zh": "跪而不叩首",
+    "how": "At the Board of Rites, refuse the prostration as Macartney's embassy did.",
+    "howZh": "禮部面前，拒絕叩首，如馬戛爾尼使團所為。"
+   },
+   {
+    "id": "trueToMacartney",
+    "t": "Say a true thing to the ambassador",
+    "zh": "同馬戛爾尼講一句真話",
+    "how": "Ask Lord Macartney to sign beside your name at the quay.",
+    "howZh": "在錨地請馬戛爾尼在你的呈文上連署。"
+   },
+   {
+    "id": "cantoneseOnce",
+    "t": "Speak Cantonese to a Cantonese man",
+    "zh": "同廣東人講一次廣東話",
+    "how": "Let Punqua carry your words into the Viceroy's yamen in his own tongue.",
+    "howZh": "在總督衙門，讓潘啟官用他自己的話替你傳譯。"
+   },
+   {
+    "id": "notAGift",
+    "t": "Carry something that is not a gift",
+    "zh": "帶一件不是禮物的東西上船",
+    "how": "Give the snuffbox to a clerk rather than to the Emperor.",
+    "howZh": "把銀鼻煙盒送給書吏，而不是送給皇帝。"
+   },
+   {
+    "id": "theDogsBone",
+    "t": "Read the plate before you answer",
+    "zh": "先看畫，再答話",
+    "how": "Find the dog in the London street and hear what it says.",
+    "howZh": "在倫敦街市那幅畫裏找到那條狗，聽聽牠說什麼。"
+   }
+  ],
+  "LEDGER_THRESHOLDS": {
+   "favor": [
+    {
+     "v": 20,
+     "en": "a clerk remembers your name",
+     "zh": "一個書吏記得你個名"
+    },
+    {
+     "v": 40,
+     "en": "the court will hear you alone",
+     "zh": "朝廷願意單獨聽你講"
+    },
+    {
+     "v": 70,
+     "en": "the Emperor asks for you by name",
+     "zh": "皇帝會點名問你"
+    }
+   ],
+   "face": [
+    {
+     "v": 20,
+     "en": "the hong merchants will deal with you",
+     "zh": "公行肯同你做生意"
+    },
+    {
+     "v": 45,
+     "en": "a mandarin will hear you to the end",
+     "zh": "有官員肯聽你講完"
+    },
+    {
+     "v": 70,
+     "en": "the Father Superior counts you a friend",
+     "zh": "神父當你是自己人"
+    }
+   ],
+   "health": [
+    {
+     "v": 60,
+     "en": "you can still walk the road north",
+     "zh": "你仲行得動北上的路"
+    },
+    {
+     "v": 30,
+     "en": "the road begins to take its toll",
+     "zh": "路開始要你付代價"
+    }
+   ],
+   "silver": [
+    {
+     "v": 1000,
+     "en": "you can buy passage, larder and fees",
+     "zh": "你買得起船腳、糧秣同雜費"
+    },
+    {
+     "v": 2500,
+     "en": "you can make a hong merchant your creditor",
+     "zh": "你可以叫公行做你債主"
+    },
+    {
+     "v": 5000,
+     "el": true,
+     "en": "you can buy your way past a gate",
+     "zh": "你可以用銀開一道門"
+    }
+   ]
+  },
+  "ENDING_BANDS": [
+   {
+    "v": 185,
+    "en": "the Emperor's particular regard",
+    "zh": "皇帝另眼相看"
+   },
+   {
+    "v": 140,
+    "en": "a friendly edict, the old terms unchanged",
+    "zh": "溫旨而已，舊例不改"
+   },
+   {
+    "v": 95,
+    "en": "the Jesuit's reflection on the audience",
+    "zh": "神父事後的感想"
+   },
+   {
+    "v": 0,
+    "en": "a decision, and nothing more",
+    "zh": "一道聖裁，僅此而已"
+   }
+  ],
+  "STATS": [
+   {
+    "t": "聖眷 · Imperial Favor",
+    "fill": 78,
+    "meter": "var(--gold)",
+    "en": "How much the Emperor and his court wish you well. When the verdict is pronounced it is weighed twice as heavily as anything else — and it is the one thing silver cannot buy outright. Humility, patience and gifts raise it; bluster and threats sink it.",
+    "zh": "皇帝與朝廷對你的眷顧。聖裁之時，權重為其他一切之兩倍——也是銀兩買不到的東西。謙恭、耐心與禮物能加；狂傲與威脅則減。",
+    "art": "<svg viewBox=\"0 0 120 60\" width=\"120\" height=\"60\"><g stroke=\"#a8842e\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"3\" x2=\"60\" y2=\"11\"/><line x1=\"60\" y1=\"49\" x2=\"60\" y2=\"57\"/><line x1=\"13\" y1=\"30\" x2=\"21\" y2=\"30\"/><line x1=\"99\" y1=\"30\" x2=\"107\" y2=\"30\"/><line x1=\"26\" y1=\"7\" x2=\"32\" y2=\"13\"/><line x1=\"88\" y1=\"47\" x2=\"94\" y2=\"53\"/><line x1=\"94\" y1=\"7\" x2=\"88\" y2=\"13\"/><line x1=\"32\" y1=\"47\" x2=\"26\" y2=\"53\"/></g><circle cx=\"60\" cy=\"30\" r=\"15\" fill=\"#d8b74a\" stroke=\"#8a6a2a\" stroke-width=\"1.8\"/><circle cx=\"60\" cy=\"30\" r=\"6\" fill=\"#8a6a2a\"/></svg>"
+   },
+   {
+    "t": "面子 · Face",
+    "fill": 50,
+    "meter": "var(--verm)",
+    "en": "Your standing among the hong merchants, the mandarin secretaries and the interpreters. Face opens doors that silver alone cannot; a merchant with no face is a merchant nobody reports. It rises with poise and gifts, and falls when you lose your temper.",
+    "zh": "你在公行、書吏與通譯面前的聲望。面子開的門，銀兩未必開得動；沒有面子的商人，沒有人替他說話。舉止得體與贈禮可增；動氣失言則減。",
+    "art": "<svg viewBox=\"0 0 120 60\" width=\"120\" height=\"60\"><g fill=\"#c8402f\" stroke=\"#7a2e26\" stroke-width=\"1.1\"><ellipse cx=\"60\" cy=\"17\" rx=\"6.5\" ry=\"12\"/><ellipse cx=\"60\" cy=\"17\" rx=\"6.5\" ry=\"12\" transform=\"rotate(72 60 30)\"/><ellipse cx=\"60\" cy=\"17\" rx=\"6.5\" ry=\"12\" transform=\"rotate(144 60 30)\"/><ellipse cx=\"60\" cy=\"17\" rx=\"6.5\" ry=\"12\" transform=\"rotate(216 60 30)\"/><ellipse cx=\"60\" cy=\"17\" rx=\"6.5\" ry=\"12\" transform=\"rotate(288 60 30)\"/></g><circle cx=\"60\" cy=\"30\" r=\"6\" fill=\"#f0e3c4\" stroke=\"#7a2e26\" stroke-width=\"1.2\"/></svg>"
+   },
+   {
+    "t": "銀兩 · Silver",
+    "fill": 42,
+    "meter": "#9aa7b0",
+    "en": "Money: passage, provisions, presents and fees — you begin with five hundred taels. Any choice you cannot pay for is greyed out before you click it. The customs, the larder, the pilot and the sea all take their cut, and the shipwreck at the quay takes ten per cent of what you kept aboard.",
+    "zh": "盤纏：船腳、糧秣、禮物與雜費——起手五百両。付不起的選項，點之前已變灰。關吏、伙房、引水人與大海各自要錢；錨地的巨浪還要帶走你留在船上的一成。",
+    "art": "<svg viewBox=\"0 0 120 60\" width=\"120\" height=\"60\"><g stroke=\"#6e6558\" stroke-width=\"1.4\" fill=\"#d8d0be\"><circle cx=\"44\" cy=\"34\" r=\"16\"/><circle cx=\"74\" cy=\"30\" r=\"16\" fill=\"#e2dac8\"/></g><g fill=\"#f7f0dc\" stroke=\"#6e6558\" stroke-width=\"1.3\"><rect x=\"39\" y=\"29\" width=\"10\" height=\"10\"/><rect x=\"69\" y=\"25\" width=\"10\" height=\"10\"/></g></svg>"
+   },
+   {
+    "t": "體力 · Health",
+    "fill": 100,
+    "meter": "#3d5c45",
+    "en": "Your body: scurvy on the water, cold at Taku, the height of Ch'eng-te. Choices that risk the body say so on the button. Fresh greens, lime juice and sleep are bought with silver; at zero health the journey simply stops where it stands.",
+    "zh": "你的身體：海上的壞血病、大沽的寒風、熱河的高地。傷身的選項，按鈕上會寫明。鮮菜、檸檬汁與安眠都要用銀兩買；體力歸零，行程便止於此處。",
+    "art": "<svg viewBox=\"0 0 120 60\" width=\"120\" height=\"60\"><path d=\"M34 30 q26 22 52 0 Z\" fill=\"#cfc7b4\" stroke=\"#6e6558\" stroke-width=\"1.4\"/><path d=\"M31 30 h58\" stroke=\"#6e6558\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><g stroke=\"#8a8478\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M50 23 q4 -6 0 -12\"/><path d=\"M60 21 q4 -7 0 -14\"/><path d=\"M70 23 q4 -6 0 -12\"/></g></svg>"
+   }
+  ],
+  "TONE_WORDS": {
+   "humble": [
+    "humble",
+    "humbly",
+    "bow",
+    "bowed",
+    "kneel",
+    "submit",
+    "modest",
+    "servant",
+    "beg",
+    "gracious",
+    "respectfully",
+    "謹",
+    "卑",
+    "恭",
+    "敬",
+    "伏",
+    "叩",
+    "求",
+    "仰",
+    "卑辭"
+   ],
+   "flatter": [
+    "flatter",
+    "flattering",
+    "praise",
+    "honour",
+    "honor",
+    "glorious",
+    "magnificent",
+    "admire",
+    "gracious",
+    "恭維",
+    "頌",
+    "仰",
+    "聖",
+    "禮",
+    "賀",
+    "謹",
+    "敬"
+   ],
+   "proud": [
+    "proud",
+    "equal",
+    "equally",
+    "refuse",
+    "refused",
+    "insist",
+    "insisted",
+    "demand",
+    "brazen",
+    "rightful",
+    "傲",
+    "平",
+    "等",
+    "不",
+    "不肯",
+    "驕",
+    "理",
+    "辯",
+    "強"
+   ],
+   "trade": [
+    "trade",
+    "trading",
+    "goods",
+    "market",
+    "profit",
+    "cargo",
+    "price",
+    "sell",
+    "buy",
+    "merchant",
+    "factory",
+    "cotton",
+    "tea",
+    "silk",
+    "clocks",
+    "telescope",
+    "貿",
+    "貨",
+    "市",
+    "利",
+    "銀",
+    "價",
+    "買",
+    "賣",
+    "絲",
+    "茶",
+    "鐘",
+    "鏡"
+   ],
+   "threat": [
+    "threat",
+    "threaten",
+    "war",
+    "gun",
+    "cannon",
+    "force",
+    "seize",
+    "army",
+    "fight",
+    "burn",
+    "威",
+    "兵",
+    "砲",
+    "強",
+    "奪",
+    "攻",
+    "火",
+    "刀"
+   ],
+   "none": []
+  },
+  "LOCAL_LINES": {
+   "royalCourt": {
+    "humble": {
+     "say": "A merchant who asks leave to speak is rarer than he thinks. Speak, Mr Harlow, and tell us what you have come for.",
+     "en": "A merchant who asks leave to speak is rarer than he thinks. Speak, Mr Harlow, and tell us what you have come for.",
+     "followup": "He is noted, Sire. The Company can hardly refuse a man who asks so quietly.",
+     "followupEn": "He is noted, Sire. The Company can hardly refuse a man who asks so quietly."
+    },
+    "flatter": {
+     "say": "Pretty words, sir. My Navy has taught me that flattery is only another kind of powder.",
+     "en": "Pretty words, sir. My Navy has taught me that flattery is only another kind of powder.",
+     "followup": "He may have the letter, Sire. The Company will not pay for the honour.",
+     "followupEn": "He may have the letter, Sire. The Company will not pay for the honour."
+    },
+    "proud": {
+     "say": "You will not lower your voice in my drawing-room? Then lower it in Peking, where it matters.",
+     "en": "You will not lower your voice in my drawing-room? Then lower it in Peking, where it matters.",
+     "followup": "He may keep his voice, Sire. The road north is long enough to take it off him.",
+     "followupEn": "He may keep his voice, Sire. The road north is long enough to take it off him."
+    },
+    "trade": {
+     "say": "Goods? I have a throne full of goods. Still — tell me what your cargo is worth to you.",
+     "en": "Goods? I have a throne full of goods. Still — tell me what your cargo is worth to you.",
+     "followup": "The Company has cargo of its own, Sire. His is smaller.",
+     "followupEn": "The Company has cargo of its own, Sire. His is smaller."
+    },
+    "threat": {
+     "say": "Threats? In St James's? Mr Dundas, note the hour. Let the man speak his piece.",
+     "en": "Threats? In St James's? Mr Dundas, note the hour. Let the man speak his piece.",
+     "followup": "He is noted, Sire. And so is the door.",
+     "followupEn": "He is noted, Sire. And so is the door."
+    },
+    "both": {
+     "say": "You would flatter and threaten in one breath. That, I am told, is the Chinese way.",
+     "en": "You would flatter and threaten in one breath. That, I am told, is the Chinese way.",
+     "followup": "It is, Sire. Which is why it should be watched.",
+     "followupEn": "It is, Sire. Which is why it should be watched."
+    },
+    "none": {
+     "say": "You have said your piece. Dundas will tell you what it is worth.",
+     "en": "You have said your piece. Dundas will tell you what it is worth.",
+     "followup": "The Company has heard him, Sire. The answer is no.",
+     "followupEn": "The Company has heard him, Sire. The answer is no."
+    }
+   },
+   "viceroy": {
+    "humble": {
+     "say": "你講得體面。坐低，慢慢講。",
+     "en": "You speak well. Sit down, and take your time.",
+     "interpreter": "大人話：你講得體面，叫你坐低，慢慢講。",
+     "interpreterEn": "His Excellency says you speak well; he tells you to sit down and take your time."
+    },
+    "flatter": {
+     "say": "你識講好說話。不過本督要聽真話。",
+     "en": "You know how to say pretty things. But I want the truth.",
+     "interpreter": "大人話：你識講好說話，不過佢要聽真話。",
+     "interpreterEn": "His Excellency says you know how to say pretty things, but that he wants the truth."
+    },
+    "proud": {
+     "say": "你唔跪？喺廣州，你冇得跪嘅。",
+     "en": "You will not kneel? In Canton, there is no kneeling for you.",
+     "interpreter": "大人話：你唔跪？喺廣州，你冇得跪嘅。",
+     "interpreterEn": "His Excellency says: you will not kneel? In Canton there is no kneeling for you."
+    },
+    "trade": {
+     "say": "你講生意。生意本督聽得多。",
+     "en": "You speak of trade. I have heard much trade.",
+     "interpreter": "大人話：你講生意，生意佢聽得多。",
+     "interpreterEn": "His Excellency says you speak of trade, and that he has heard much trade."
+    },
+    "threat": {
+     "say": "你嚇我。喺呢度，冇人敢。",
+     "en": "You threaten me. Here, nobody dares.",
+     "interpreter": "大人話：你嚇佢，喺呢度冇人敢。",
+     "interpreterEn": "His Excellency says you threaten him, and that here nobody dares."
+    },
+    "both": {
+     "say": "你又捧又嚇。想瞞本督？",
+     "en": "You flatter and threaten in the same breath. You think to deceive me?",
+     "interpreter": "大人話：你又捧又嚇，想瞞佢？",
+     "interpreterEn": "His Excellency says you flatter and threaten together, and asks whether you mean to deceive him."
+    },
+    "none": {
+     "say": "本督聽完。你想點呢？",
+     "en": "I have heard you out. What do you want?",
+     "interpreter": "大人話：佢聽完，你想點呢？",
+     "interpreterEn": "His Excellency says he has heard you out, and asks what you want."
+    }
+   },
+   "aud1": {
+    "humble": {
+     "say": "跪着說話，倒也老實。",
+     "en": "He says that speaking from his knees is at least honest.",
+     "interpreter": "Huang shang, ta gui zhe shuo hua, dao ye lao shi.",
+     "interpreterEn": "Your Majesty, he says that speaking from his knees is, at least, honest."
+    },
+    "flatter": {
+     "say": "你倒是會說話。",
+     "en": "He says you do know how to speak.",
+     "interpreter": "Huang shang, ta dao shi hui shuo hua.",
+     "interpreterEn": "Your Majesty, he says you do know how to speak."
+    },
+    "proud": {
+     "say": "朕的帳內，你站着。",
+     "en": "He says: in my tent, you stand.",
+     "interpreter": "Huang shang, zai nin de zhang nei, ta zhe zhe.",
+     "interpreterEn": "Your Majesty, he says that in your tent, you stand."
+    },
+    "trade": {
+     "say": "你要說買賣。皇帝不談買賣。",
+     "en": "He says you wish to speak of trade, and that the Emperor does not deal in trade.",
+     "interpreter": "Huang shang, ta yao shuo mai mai. Huang di bu tan mai mai.",
+     "interpreterEn": "Your Majesty, he says you wish to speak of trade, and that the Emperor does not deal in trade."
+    },
+    "threat": {
+     "say": "你帶了砲來麼？",
+     "en": "He asks whether you have brought cannon.",
+     "interpreter": "Huang shang, ta dai le pao lai me?",
+     "interpreterEn": "Your Majesty, he asks whether you have brought cannon."
+    },
+    "both": {
+     "say": "你又捧又嚇。",
+     "en": "He says you both flatter and threaten.",
+     "interpreter": "Huang shang, ta you peng you xia.",
+     "interpreterEn": "Your Majesty, he says you both flatter and threaten."
+    },
+    "none": {
+     "say": "說下去。",
+     "en": "He says: go on.",
+     "interpreter": "Huang shang, ta shuo xia qu.",
+     "interpreterEn": "Your Majesty, he says: go on."
+    }
+   }
+  }
+ },
+ "scenes": {
+  "countinghouse": {
+   "companions": [
+    {
+     "who": "Father Poirot",
+     "whoZh": "蒲若神父",
+     "what": "Let him argue the protocol with the commissary while you read the tribute rolls",
+     "whatZh": "讓他同欽差大臣講儀注，你去看貢冊",
+     "cost": 0,
+     "costText": "一日",
+     "diff": {
+      "day": 1,
+      "favor": 2
+     },
+     "text": "The Father spent the afternoon on the word 'ergo' and came back with a list of gifts that had suddenly fewer enemies.",
+     "textZh": "神父用一個下午同「欽此」兩字搏鬥，回來時手上多了一張少幾個仇家的禮物清單。"
+    }
+   ],
+   "ask": true,
+   "askNext": "eic",
+   "panel": "eic",
+   "t": "II bis. The Counting-House",
+   "zh": "二之一 · 等候公文",
+   "map": null,
+   "sim": [
+    {
+     "role": "dundas",
+     "say": "The letter is engrossed, sir, and the Board of Trade will pass it in March. But a letter opens a door; it does not pay a passage. The Company must find you a berth, and the Company will not carry a man who is neither factor nor passenger on their own account.",
+     "en": "The letter is engrossed, sir, and the Board of Trade will pass it in March. But a letter opens a door; it does not pay a passage. The Company must find you a berth, and the Company will not carry a man who is neither factor nor passenger on their own account.",
+     "zh": "公函正在謄寫，先生，貿易部三月便會用印。但公函只開門，不付船腳。先生要坐 位子，得由公司安排；公司不載既非 Factors、亦非自費乘客之人。"
+    },
+    {
+     "role": "macartney",
+     "say": "I sail in September with the ambassador's fleet u2014 the Hindostan and the rest, and we lie off Canton in July. My instructions are exact: the embassy carries the King's business and no man's private business. I cannot take you. I would not insult you by pretending otherwise.",
+     "en": "I sail in September with the ambassador's fleet u2014 the Hindostan and the rest, and we lie off Canton in July. My instructions are exact: the embassy carries the King's business and no man's private business. I cannot take you. I would not insult you by pretending otherwise.",
+     "zh": "我九月隨使團艦隊起航——Hindostan 號諸艦——七月泊於黃埔。我的訓令寫得一毫不含糊：使團只運國事，不運私事。我帶不了你；假意應承，才是侮辱你。"
+    },
+    {
+     "role": "harlow",
+     "say": "Then I will go to Leadenhall Street and be examined by nine directors in powdered wigs, in their own counting-house, on their own terms.",
+     "en": "Then I will go to Leadenhall Street and be examined by nine directors in powdered wigs, in their own counting-house, on their own terms.",
+     "zh": "那麼我去律倫街，在東印度會館的算盤房裡，在九位粉白假髮董事面前，按他們的條件受審。"
+    }
+   ],
+   "text": "Weeks pass in London, and the weather is the colour of the Thames in February. The King's letter lies in a drawer at the Horse Guards while clerks copy it fair; the Board of Trade will not pass it until March; and the East India Company, which owns every ship that will lie off Canton in July, has no instructions to carry you at all.\n\nLord Macartney's embassy is fitted out in Deptford: the Hindostan and two others of the line, the presents in crates under seal, and an Ambassador's Instructions that permit exactly one kind of passenger. He tells you so himself, on the pavement, with his hat in his hand, and he is not sorry about it.",
+   "textZh": "倫敦的幾個星期過去了，天色如二月泰晤士河的顏色。英王的國書躺在陸軍總部的抽屜裏等書吏謄清；貿易部三月才肯用印；而擁有七月將泊黃埔每一條船的東印度公司，並無任何指示要載你同行。\n\n馬戛爾尼勳爵的使團正在德普特福德裝備：Hindostan 號等兩條兵船，禮物封箱在艙，而《大使訓令》只准得一類乘客。他本人在石板路上對你直說，帽子拿在手裡，卻並不抱歉。",
+   "choices": [
+    {
+     "label": "Go to Leadenhall Street and be examined by the directors",
+     "hint": "Their counting-house, their terms, their questions.",
+     "labelZh": "前往律倫街，在董事面前受審",
+     "hintZh": "他們的算盤房，他們的條件，他們的問題。",
+     "diff": {
+      "face": 4
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "You waited the winter out and went to Leadenhall Street in the spring.",
+       "zh": "你等過了一冬，春天才踏進律倫街。"
+      }
+     ],
+     "next": "eic"
+    },
+    {
+     "label": "Ask Dundas for a letter of credit against the King's letter",
+     "hint": "The King's name opens doors the Company's will not.",
+     "labelZh": "請鄧達斯以國書作信用狀",
+     "hintZh": "英王的名頭能開公司不開的門。",
+     "diff": {
+      "favor": 4,
+      "face": 2
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "Dundas wrote you a letter of credit, reluctantly, in his own hand.",
+       "zh": "鄧達斯不情不願地親手寫了一封信用狀給你。"
+      }
+     ],
+     "next": "eic"
+    },
+    {
+     "label": "Buy your own passage outright, and owe nobody but the sea",
+     "hint": "No Company, no embassy, no patron.",
+     "labelZh": "自掏腰包買船位——不欠公司，不欠使團，不欠任何人",
+     "hintZh": "沒有公司，沒有使團，沒有靠山。",
+     "diff": {
+      "day": 2,
+      "face": 8
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "selfPaid",
+       "value": true
+      },
+      {
+       "op": "log",
+       "en": "You booked a berth on your own account, in your own name.",
+       "zh": "你以自己的名義、自己的錢，買了一個船位。"
+      }
+     ],
+     "next": "eic"
+    }
+   ]
+  },
+  "macartneyQuay": {
+   "road": true,
+   "map": [
+    95,
+    530
+   ],
+   "ship": "auto",
+   "panel": "eic",
+   "t": "XIV bis. The Ambassador's Word",
+   "zh": "十四之一 · 大使一句話",
+   "sim": [
+    {
+     "role": "macartney",
+     "say": "I will carry it, Mr Harlow. Not for the Company — they seal their wagons against a man with no name on the manifest. Because in a fortnight you will stand in front of a man who decides things, and I would rather answer for you myself.",
+     "en": "I will carry it, Mr Harlow. Not for the Company — they seal their wagons against a man with no name on the manifest. Because in a fortnight you will stand in front of a man who decides things, and I would rather answer for you myself.",
+     "zh": "我替你帶去，哈洛先生。不是為公司——他們把車門封死，不載名冊外的人。是因為兩星期後你要站在一個能定乾坤的人面前；由我來替你說話，比由他們來得好。"
+    },
+    {
+     "role": "comprador",
+     "say": "Master Harlow! Your crates go aboard first, no? Tide will not wait for any man, ambassador or no ambassador.",
+     "en": "Master Harlow! Your crates go aboard first, no? The tide will not wait for any man, ambassador or no ambassador.",
+     "zh": "哈洛先生！您的貢箱先上船，是不是？潮水不等人，大使也好不是大使也好。"
+    }
+   ],
+   "text": "The lord in the plain coat writes his name at the foot of your petition, in a hand that has signed a hundred of them, and folds the paper into his breastcoat. Behind him the crates go down the gangway: a planetarium, telescopes, clocks, Wedgwood — the embassy doing exactly what you came out to do, and doing it with permission.\n\nThe ambassador's secretary, a young man with a stiff neck, adds the one instruction the Company never gave you: speak little; the Mandarin secretary hears everything, and the Emperor decides in a sentence. Then he is gone down the quay, and the tide is turning.",
+   "textZh": "那位便服的勳爵在呈文末端簽了名——那隻手簽過上百份文件——然後把紙對摺，揣進胸前。身後，貢箱沿跳板下船：一座天象儀、幾副望遠鏡、座鐘、威基伍德瓷器——使團正做著你千里迢迢要做的同一件事，而且做得有官方憑據。\n\n大使的書記，一個頸子僵硬的年輕人，補上一條公司從未吩咐過的話：少說話；書吏的耳朵比狐狸還靈，皇帝一句話便定生死。說完他便沿碼頭去了，潮水正轉。",
+   "choices": [
+    {
+     "label": "Bow low and thank him — say nothing more",
+     "labelZh": "深深一拜，道謝而已，不再多言",
+     "diff": {
+      "face": 3
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "Macartney will carry your petition north.",
+       "zh": "馬戛爾尼會把你的呈文帶上北方。"
+      }
+     ],
+     "next": "wharf2"
+    },
+    {
+     "label": "Ask him to sign beside your name — and say what you will give the Emperor",
+     "labelZh": "請他在呈文上連署——並說出你打算給皇帝甚麼",
+     "diff": {
+      "face": 6,
+      "favor": -2
+     },
+     "act": [
+      {
+       "op": "secret",
+       "id": "trueToMacartney"
+      },
+      {
+       "op": "log",
+       "en": "Macartney writes his name beside yours, and asks what you mean to give the Emperor.",
+       "zh": "馬戛爾尼在呈文上連署，並問你打算給皇帝甚麼。"
+      }
+     ],
+     "next": "wharf2"
+    }
+   ]
+  }
+ },
+ "revised": {
+  "aud1": {
+   "simIf": [
+    {
+     "cond": {
+      "op": "cmp",
+      "field": "kowtow",
+      "cmp": "===",
+      "value": "full"
+     },
+     "turn": {
+      "role": "emperor",
+      "say": "你行了全禮。朕聽得見你膝下的聲音——三跪九叩，一聲不少。",
+      "en": "You performed the full rite. I heard your knees — three kneelings and nine prostrations, not one missing.",
+      "zh": "你行了全禮。朕聽得見你膝下的聲音——三跪九叩，一聲不少。"
+     }
+    },
+    {
+     "cond": {
+      "op": "cmp",
+      "field": "macartney",
+      "cmp": "==",
+      "value": true
+     },
+     "turn": {
+      "role": "emperor",
+      "say": "呈文上還有馬戛爾尼的名字。英吉利人替英吉利人說話——這也算一項本領。",
+      "en": "There is Macartney's name on the petition as well. An Englishman speaking for an Englishman — that is a talent too.",
+      "zh": "呈文上還有馬戛爾尼的名字。英吉利人替英吉利人說話——這也算一項本領。"
+     }
+    },
+    {
+     "cond": {
+      "op": "cmp",
+      "field": "kowtow",
+      "cmp": "===",
+      "value": "none"
+     },
+     "turn": {
+      "role": "emperor",
+      "say": "你只躬了身。這個，朕記得。",
+      "en": "You bowed, and did not strike your head. That, I shall remember.",
+      "zh": "你只躬了身。這個，朕記得。"
+     }
+    }
+   ],
+   "panel": "tent",
+   "map": [
+    625,
+    80
+   ],
+   "tent": true,
+   "ask": true,
+   "askNext": "aud2",
+   "t": "XI. The Audience · First Words",
+   "zh": "十一 · 御前初對",
+   "text": "Inside, under silk the colour of dawn, sits the Qianlong Emperor — eighty-one years old, small, bright-eyed, wheezing faintly with age, wearing a plain yellow robe that makes the jade sceptre at his belt look cheap. Around the tent, forty mandarins kneel like a field of grey stone.\n\nThe Emperor looks at you a long moment.\n\n'So you are the Englishman the painting promised. Rise in my presence — I am told your knees are not trained for ours.'\n\nA dry chuckle moves through the mandarins. Father Poirot stands at your elbow. You speak English. He puts it into Mandarin for the Emperor — in his own foreign accent.",
+   "textZh": "帳內，曙光色的繭綢之下，坐着乾隆皇帝——八十一歲，身量不高，目光爍然，微微喘着老人的氣，一襲素黃袍，使腰間玉如意都顯得俗氣。帳外四十位大臣跪如灰石之田。\n\n皇帝凝視你良久。\n\n「你便是畫上那英吉利人。平身——朕聞你之膝，不曾習過朕的規矩。」\n\n大臣間起一陣乾笑。蒲若神父立在你肘側。你說英文。他用帶外國口音的普通話，譯給乾隆皇帝聽。",
+   "sim": [
+    {
+     "role": "harlow",
+     "say": "Your Majesty. I am John Harlow, a merchant of London. I ask leave to present a gift.",
+     "en": "Your Majesty. I am John Harlow, a merchant of London. I ask leave to present a gift.",
+     "zh": "陛下。我是約翰・哈洛，倫敦商人。請准呈上禮物。"
+    },
+    {
+     "role": "priest",
+     "say": "Huang shang. Zhe ge ren jiao Yuehan Ha Luo. Lundun shang ren. Ta qing zhun, cheng shang li wu.",
+     "en": "Your Majesty. This man is John Harlow, a London merchant. He asks leave to present a gift.",
+     "zh": "皇上。這個人叫約翰・哈洛，倫敦商人。他請准呈上禮物。"
+    },
+    {
+     "role": "emperor",
+     "say": "你便是畫上那英吉利人。平身。朕聞你之膝，不曾習過朕的規矩。",
+     "zh": "你便是畫上那英吉利人。平身。朕聞你之膝，不曾習過朕的規矩。",
+     "en": "So you are the Englishman the painting promised. Rise. Your knees were not trained for ours."
+    },
+    {
+     "role": "gloss",
+     "say": "He says you are the Englishman from the painting. Rise. Your knees, he says, were never trained to his rule.",
+     "en": "He says you are the Englishman from the painting. Rise. Your knees, he says, were never trained to his rule.",
+     "zh": "他說：你就是畫上那個英吉利人。平身。你的膝不曾習過他的規矩。"
+    }
+   ],
+   "choices": [
+    {
+     "label": "Thank him in English; let Poirot put it into Mandarin",
+     "hint": "The priest's accent goes with the thanks.",
+     "labelZh": "用英文稱謝，由蒲若譯成普通話",
+     "hintZh": "謝恩隨神父的口音進去。",
+     "harlow": "I thank Your Majesty for receiving me. The grace is more than a merchant deserves.",
+     "harlowZh": "謝陛下召見。此恩非商人所敢當。",
+     "priestZh": "皇上。他感謝皇上接見他。他說，這恩典比一個商人該得的多。",
+     "priestEn": "Your Majesty. He thanks you for receiving him. He says the grace is more than a merchant deserves.",
+     "priestSay": "Huang shang. Ta gan xie huang shang jie jian ta. Zhe en dian bi yi ge shang ren gai de de duo.",
+     "emperorSay": "既知謝恩，便先起身。朕還要聽你說明來意。",
+     "emperorEn": "Your thanks are heard. Rise now, and tell me why you have come.",
+     "emperorZh": "既知謝恩，便先起身。朕還要聽你說明來意。",
+     "diff": {
+      "favor": 10,
+      "face": 2
+     },
+     "act": [
+      {
+       "op": "if",
+       "branches": [
+        {
+         "cond": {
+          "op": "raw",
+          "expr": "!state.coached"
+         },
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "favor": -6
+           }
+          },
+          {
+           "op": "log",
+           "en": "Poirot's Mandarin stumbled — the Emperor noticed the accent.",
+           "zh": "蒲若的普通話一頓——皇帝聽出了口音。"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "next": "aud2"
+    },
+    {
+     "label": "Say only: Harlow, of London, merchant",
+     "hint": "Simplicity cannot be faulted.",
+     "labelZh": "只說：哈洛，倫敦商人",
+     "hintZh": "簡單，無可指摘。",
+     "harlow": "Harlow, of London. A merchant.",
+     "harlowZh": "哈洛，倫敦人，一個商人。",
+     "priestZh": "皇上。他說他叫哈洛，倫敦人，一個商人。",
+     "priestEn": "Your Majesty. He says his name is Harlow, of London, a merchant.",
+     "priestSay": "Huang shang. Ta shuo ta jiao Ha Luo. Lundun ren. Yi ge shang ren.",
+     "emperorSay": "倫敦商人，朕記下了。把你所求之事說清楚。",
+     "emperorEn": "A merchant of London. I have noted it. State clearly what you seek.",
+     "emperorZh": "倫敦商人，朕記下了。把你所求之事說清楚。",
+     "diff": {
+      "favor": 4,
+      "face": 6
+     },
+     "next": "aud2"
+    },
+    {
+     "label": "Ask that your King's letter be read now",
+     "hint": "Impatience is a kind of ambition.",
+     "labelZh": "請即宣讀英王國書",
+     "hintZh": "性急，也是一種野心。",
+     "harlow": "I bring a letter from my King. I ask that it be read now.",
+     "harlowZh": "我帶來我王的國書，請現在宣讀。",
+     "priestZh": "皇上。他帶來他國王的一封信。他請現在就讀。",
+     "priestEn": "Your Majesty. He brings a letter from his king, and asks that it be read now.",
+     "priestSay": "Huang shang. Ta dai lai ta guo wang de yi feng xin. Ta qing xian zai jiu du.",
+     "emperorSay": "國書自有禮部呈覽。先回答朕的問題，不必催促。",
+     "emperorEn": "The Board of Rites will present the letter in due course. Answer my question first; there is no need to hurry me.",
+     "emperorZh": "國書自有禮部呈覽。先回答朕的問題，不必催促。",
+     "diff": {
+      "favor": -4,
+      "face": 10
+     },
+     "next": "aud2"
+    },
+    {
+     "label": "Offer him the astronomeru2019s telescope, and speak of the heavens",
+     "hint": "A subject the Board of Astronomy will fight over.",
+     "labelZh": "獻上天文望遠鏡，並談起天上之事",
+     "hintZh": "天文局會為此爭個不休。",
+     "harlow": "Your Majesty, the heavens are the same in London as in Peking. I bring you a glass that makes them nearer.",
+     "harlowZh": "陛下，倫敦與北京同此天穹。我獻上一具玻璃，使星辰更近。",
+     "priestZh": "皇上。他說天上之事，倫敦與北京相同。他帶來一件玻璃器物，能使星辰更近。",
+     "priestEn": "Your Majesty. He says the heavens are the same in London as in Peking. He has brought a glass instrument that makes the stars nearer.",
+     "priestSay": "Huang shang. Ta shuo tian shang zhi shi, Lundun tong Beijing xiang tong. Ta dai lai yi jian bo li qi wu, neng shi xing chen geng jin.",
+     "emperorSay": "天象之器？朕之欽天監自有渾儀。留在此處罷。",
+     "emperorEn": "An instrument for the sky? My Board of Astronomy has its armillary sphere. Leave it there.",
+     "emperorZh": "天象之器？朕之欽天監自有渾儀。留在此處罷。",
+     "diff": {
+      "favor": 6,
+      "face": 2
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "offeredTelescope",
+       "value": true
+      },
+      {
+       "op": "log",
+       "en": "You offered the telescope at the audience itself.",
+       "zh": "你在御前獻上了望遠鏡。"
+      }
+     ],
+     "next": "aud2"
+    },
+    {
+     "label": "Say nothing, and wait for the Emperor to speak first",
+     "hint": "Silence is a posture; the court will read it.",
+     "labelZh": "不語，先等皇帝開口",
+     "hintZh": "沉默也是一種姿態；朝廷自會讀出來。",
+     "harlow": "Your Majesty. I wait upon your word.",
+     "harlowZh": "陛下，我候旨。",
+     "priestZh": "皇上。他說，他候著您的吩咐。",
+     "priestEn": "Your Majesty. He says he waits upon Your Majestyu2019s word.",
+     "priestSay": "Huang shang. Ta shuo, ta hou zhe nin de fen fu.",
+     "emperorSay": "好。既不急於進獻，便先答朕一問：英吉利在何處？",
+     "emperorEn": "Good. Since you are in no haste to present, answer me a question first: where is England?",
+     "emperorZh": "好。既不急於進獻，便先答朕一問：英吉利在何處？",
+     "diff": {
+      "favor": 8,
+      "face": 8
+     },
+     "act": [
+      {
+       "op": "secret",
+       "id": "emperorFirst"
+      }
+     ],
+     "next": "aud2"
+    }
+   ]
+  },
+  "canton": {
+   "panel": "factory",
+   "map": [
+    80,
+    540
+   ],
+   "factory": true,
+   "market": true,
+   "ask": true,
+   "askNext": "viceroy",
+   "t": "IV. The Thirteen Factories — Market Day",
+   "zh": "四 · 十三行 · 行市",
+   "text": "Market day in the Factory quarter. The Factories fly their colours — British, Danish, French, Dutch, Imperial — over godowns heavy with tea, raw silk and nankeen. Junks and sampans crowd the river; the Hoppo's guard counts every bale twice.\n\nYou have woolens to turn, factors to court, and a Viceroy to petition. The hongs open at dawn; the tide serves when it chooses.",
+   "textZh": "行市之日，十三行碼頭。各國商館懸旗——英、丹、法、荷、帝國——旗影之下，貨棧堆滿茶葉、生絲與南京布。江面舢板與蛋艇擁擠；粵海關差役把每件貨查量兩遍。\n\n你手上有呢絨待售，有各國行商要周旋，有一紙呈文要遞。行商卯時開門；潮水，卻由天。",
+   "choices": [
+    {
+     "label": "Turn a quick trade on the woolen bales",
+     "labelZh": "把呢絨包快價脫手",
+     "hint": "Two days on the quay; the market decides.",
+     "diff": {
+      "day": 2
+     },
+     "act": [
+      {
+       "op": "if",
+       "branches": [
+        {
+         "cond": {
+          "op": "chance",
+          "p": 55.0
+         },
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "silver": 120,
+            "face": 4
+           }
+          },
+          {
+           "op": "log",
+           "en": "The woolens sold briskly — 120 taels.",
+           "zh": "呢絨暢銷——得銀一百二十両。"
+          },
+          {
+           "op": "coin"
+          }
+         ]
+        },
+        {
+         "cond": {
+          "op": "chance",
+          "p": 60.0
+         },
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "silver": 40
+           }
+          },
+          {
+           "op": "log",
+           "en": "A middling market — 40 taels after fees.",
+           "zh": "市況平平——扣除規費得銀四十両。"
+          }
+         ]
+        },
+        {
+         "cond": null,
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "silver": -60,
+            "face": -2
+           }
+          },
+          {
+           "op": "log",
+           "en": "The Hoppo's clerk found 'flaws' in your bales.",
+           "zh": "關吏在呢絨包裡挑出「毛病」。"
+          },
+          {
+           "op": "coin"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "next": "canton"
+    },
+    {
+     "label": "Dine with the Danish factor for gossip — 15 taels",
+     "labelZh": "與丹國領事宴敘——十五両",
+     "cost": 15,
+     "diff": {
+      "day": 1,
+      "face": 6
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "Rumor over the claret: the Viceroy's 'poor-levey' is already in the provincial coffers.",
+       "zh": "紅酒過三巡的風聞：總督的「窮黎捐」早已記入藩庫。"
+      }
+     ],
+     "next": "canton"
+    },
+    {
+     "label": "Buy a tip on the tea sample from the comprador's boy",
+     "labelZh": "向買辦的小夥計買一個茶樣的門路",
+     "hint": "Boys hear everything on the quay, and some of it is true.",
+     "hintZh": "碼頭上的小夥計乜都聽得到，當中有啲係真嘅。",
+     "gamble": {
+      "odds": 50,
+      "stake": "twenty taels and your patience",
+      "win": {
+       "diff": {
+        "favor": 8,
+        "face": 2
+       },
+       "text": "The boy was right: the committee praised your sample before they tasted it, and a clerk wrote your name in the fair book.",
+       "textZh": "小夥計冇講大話：茶樣委未試味就讚你嘅茶，書吏把你的名字寫落公平簿。"
+      },
+      "lose": {
+       "diff": {
+        "silver": -20,
+        "face": -4
+       },
+       "text": "The boy sold you yesterday's advice, and the committee looked at your sample the way a man looks at a bill.",
+       "textZh": "小夥計賣咗你聽日嘅說話，茶樣委望你個茶樣嘅眼神，望住一張單。"
+      }
+     },
+     "next": null
+    },
+    {
+     "label": "Promenade the quay — flags, junks, the city wall",
+     "labelZh": "碼頭散步——看旗、看船、看城牆",
+     "diff": {
+      "day": 1,
+      "face": 2
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "A sampan woman sold you a paper of dried lychees.",
+       "zh": "蛋家婦人賣你一包荔枝乾。"
+      }
+     ],
+     "next": "canton"
+    },
+    {
+     "label": "Proceed to the Viceroy's yamen with Master Punqua",
+     "labelZh": "隨潘啟官赴總督衙門",
+     "diff": {
+      "day": 1
+     },
+     "next": "viceroy"
+    }
+   ]
+  },
+  "dagu": {
+   "companions": [
+    {
+     "who": "Macartney's secretary",
+     "whoZh": "馬戛爾尼的書記",
+     "what": "Ask him to slip your name onto the ambassador's list of passengers",
+     "whatZh": "請他在大使的乘客名單上把你的名字塞進去",
+     "cost": 20,
+     "costText": "20両 · 一分人情",
+     "diff": {
+      "face": 4
+     },
+     "text": "The young man looked at you a long moment, then wrote a name that was not quite your name — and that would pass.",
+     "textZh": "那年輕人望了你很久，然後寫了一個不太像你、卻通得過的名字。"
+    }
+   ],
+   "panel": "forts",
+   "ask": true,
+   "askNext": "peking",
+   "map": [
+    500,
+    186
+   ],
+   "sim": [
+    {
+     "role": "commissioner",
+     "say": "貢物件件須登冊。擇一主件，御前呈進。你選哪一件？",
+     "en": "Every case must be entered in the tribute rolls. Choose one centrepiece to carry before the Emperor. Which do you present?",
+     "zh": "貢物件件須登冊。擇一主件，御前呈進。你選哪一件？"
+    }
+   ],
+   "t": "VII. The Dagu Roads · Imperial Commissary",
+   "zh": "七 · 大沽查貢",
+   "text": "Tientsin. Beyond the mud-flats of the Dagu, imperial commissioner Liang Ken-t'ang receives you beneath the forts' green-and-yellow banners. The tribute cases are opened and the register laid out before you.",
+   "textZh": "天津。大沽泥灘之外，欽差梁肯堂在炮臺黃綠旌旗之下受你參謁。貢箱開列，貢冊展在案前。",
+   "choices": [
+    {
+     "label": "The Blue Glass Vase — the colour of sea-porcelain",
+     "hint": "Unique; the colour of your portrait's vase.",
+     "labelZh": "藍玻璃瓶——海瓷之色",
+     "hintZh": "孤品；即畫像中所持者。",
+     "diff": {
+      "favor": 14
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "centrepiece",
+       "value": "vase"
+      },
+      {
+       "op": "log",
+       "en": "The vase was entered in the tribute rolls as centrepiece.",
+       "zh": "藍瓶登入貢冊，定為御前主件。"
+      }
+     ],
+     "next": "peking"
+    },
+    {
+     "label": "The Astronomical Telescope — instruments of heaven",
+     "hint": "Mandarins of the Board of Astronomy will covet it.",
+     "labelZh": "天文望遠鏡——觀天之器",
+     "hintZh": "欽天監諸公必生覬覦。",
+     "diff": {
+      "favor": 10,
+      "face": 4
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "centrepiece",
+       "value": "telescope"
+      }
+     ],
+     "next": "peking"
+    },
+    {
+     "label": "The Wedgwood Porcelain — 'so the Emperor may compare'",
+     "hint": "A dangerous joke on the potteries.",
+     "labelZh": "威基伍德瓷器——供聖上比較",
+     "hintZh": "對景德鎮而言，近乎冒犯的玩笑。",
+     "diff": {
+      "favor": 5,
+      "face": 8
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "centrepiece",
+       "value": "porcelain"
+      }
+     ],
+     "next": "peking"
+    },
+    {
+     "label": "Pay the pilot to slip the forts after dark",
+     "labelZh": "買通領港，趁夜避過炮臺",
+     "hint": "The tide runs faster than the garrison's watch, but not by much.",
+     "hintZh": "潮行得過守軍快過守軍嘅眼，但唔係快好多。",
+     "gamble": {
+      "odds": 50,
+      "stake": "sixty taels and a night's sleep",
+      "win": {
+       "diff": {
+        "favor": 6,
+        "day": -1,
+        "health": -4
+       },
+       "text": "The pilot took you through the dark between the forts without a shot fired, and the tide gave back a day of your life.",
+       "textZh": "領港趁黑喺炮臺之間帶你過去，一炮未發；潮又還了你一日命。"
+      },
+      "lose": {
+       "diff": {
+        "silver": -60,
+        "health": -10,
+        "face": -4
+       },
+       "text": "A gun spoke before the pilot spoke. The crew heard it, the garrison heard it, and the commissioner certainly heard it.",
+       "textZh": "領港未開口，炮先開。船聽到，守軍聽到，欽差大臣更加聽到。"
+      }
+     },
+     "next": null
+    },
+    {
+     "label": "The Model Air-Pump — a demonstration of science",
+     "hint": "Curious; may baffle the court.",
+     "labelZh": "抽氣機模型——格致之演示",
+     "hintZh": "新奇；滿朝或不明所以。",
+     "diff": {
+      "favor": 8
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "centrepiece",
+       "value": "airpump"
+      }
+     ],
+     "next": "peking"
+    }
+   ]
+  },
+  "kowtow": {
+   "panel": "gate",
+   "ask": true,
+   "askNext": "chengde",
+   "map": [
+    510,
+    132
+   ],
+   "sim": [
+    {
+     "role": "commissioner",
+     "say": "禮部照例：外國使臣入覲，行三跪九叩之禮——此我朝二百餘年之儀也。天子受降表、受國書、受貢物，皆以此禮為準。",
+     "en": "By the regulation of the Board of Rites: a foreign envoy at the audience performs three kneelings and nine prostrations. It has been the rite of this court for two hundred years. The Emperor receives the credentials, the tribute and the envoys by this rite, and by no other.",
+     "zh": "禮部照例：外國使臣入覲，行三跪九叩之禮——此我朝二百餘年之儀也。天子受降表、受國書、受貢物，皆以此禮為準。"
+    },
+    {
+     "role": "macartney",
+     "say": "Then I will say to the Board what I have already written home. A British subject does not strike his head before a man who is not his sovereign. My embassy has no cushion to kneel on — and I will not kneel on one if it has.",
+     "en": "Then I will say to the Board what I have already written home. A British subject does not strike his head before a man who is not his sovereign. My embassy has no cushion to kneel on — and I will not kneel on one if it has.",
+     "zh": "那麼我就把對禮部講過的、也已經寫回英國的話，再講一次。英國臣民不向非本國之君叩首。我的使團沒有拜墊可跪——就算有，我也不跪。"
+    },
+    {
+     "role": "commissioner",
+     "say": "禮部委員把三個拜墊逐一擺在你面前，退後一步。堂上無人再說話，只等你。",
+     "en": "The deputy sets the three cushions before you, one by one, and steps back. No one else speaks; the hall waits for you.",
+     "zh": "禮部委員把三個拜墊逐一擺在你面前，退後一步。堂上無人再說話，只等你。"
+    }
+   ],
+   "histNote": "The rite in dispute is the 三跪九叩 — three kneelings and nine prostrations before the throne. The British embassy of 1792–94 refused the full prostration; what was done at Ch'eng-te in September 1793 was that the envoys bowed without striking their heads, the Jesuit performing the prostration on their behalf. Sources: George Staunton, An Authentic Account of an Embassy from the King of Great Britain to the Emperor of China (London, 1797); the instructions to Macartney (1792); the Jesuits' own reports (Archives of the Society of Jesus, Rome); the Board of Rites' protocol for foreign envoys and the Grand Council's memorials (軍機處檔案).",
+   "t": "IX. The Question of the Kowtow",
+   "zh": "九 · 叩頭之爭",
+   "text": "The Board of Rites sends a deputy to hear your answer. He places three cushions on the floor and watches you the way a hawk watches a field-mouse.\n\nBehind him the argument is still going. Macartney has refused the prostration for his whole embassy; the Jesuits, who have been kneeling at this altar since the Yongzheng emperor's audience of 1724, have been asked to do it for them. The deputy has three cushions, and four ways of answering him.",
+   "textZh": "禮部委員前來聽你回話。他在地上安置三個拜墊，目光鷹隼一般釘在你身上。",
+   "choices": [
+    {
+     "label": "Perform the full kowtow — three kneelings, nine prostrations",
+     "hint": "All that Heaven asks… and your King will read it in the dispatches.",
+     "labelZh": "行三跪九叩全禮",
+     "hintZh": "上天所求者盡此——而你的國王將在文報中讀到。",
+     "diff": {
+      "favor": 22,
+      "face": -25
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "kowtow",
+       "value": "full"
+      },
+      {
+       "op": "log",
+       "en": "You performed the full kowtow at the Board of Rites.",
+       "zh": "你在禮部行了三跪九叩全禮。"
+      }
+     ],
+     "next": "chengde"
+    },
+    {
+     "label": "Kneel on one knee, as before your own sovereign",
+     "hint": "The proud answer of the Macartney precedent.",
+     "labelZh": "單膝下跪——如見本國君主",
+     "hintZh": "馬戛爾尼先例的傲岸答案。",
+     "diff": {
+      "favor": 2,
+      "face": 18
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "kowtow",
+       "value": "knee"
+      },
+      {
+       "op": "log",
+       "en": "You knelt on one knee, as to your own King.",
+       "zh": "你單膝下跪，如朝本國之君。"
+      }
+     ],
+     "next": "chengde"
+    },
+    {
+     "label": "Kneel on both knees as to your own king — no prostrations",
+     "hint": "The compromise: obeisance without abasement.",
+     "labelZh": "雙膝跪而不叩——折衷成禮",
+     "hintZh": "折衷：致敬而不自屈。",
+     "diff": {
+      "favor": 12,
+      "face": 4
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "kowtow",
+       "value": "compromise"
+      },
+      {
+       "op": "log",
+       "en": "The compromise was written into the protocol.",
+       "zh": "折衷之禮載入儀注。"
+      }
+     ],
+     "next": "chengde"
+    },
+    {
+     "label": "Refuse the prostration — as Macartney's embassy did",
+     "hint": "The English answer of 1793: bow, but do not strike the head.",
+     "labelZh": "拒不行叩首——如馬戛爾尼使團所為",
+     "hintZh": "一七九三年英國的答案：可以躬身，但不叩首。",
+     "diff": {
+      "favor": -10,
+      "face": 26
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "kowtow",
+       "value": "none"
+      },
+      {
+       "op": "secret",
+       "id": "refuseBow"
+      },
+      {
+       "op": "log",
+       "en": "You bowed, and you did not strike your head. The deputy wrote it down exactly.",
+       "zh": "你行了禮，但沒有叩首。禮部委員一字不差地記了下來。"
+      }
+     ],
+     "next": "chengde"
+    }
+   ]
+  },
+  "royalCourt": {
+   "simIf": [
+    {
+     "cond": {
+      "op": "cmp",
+      "field": "favor",
+      "cmp": ">=",
+      "value": 30
+     },
+     "turn": {
+      "role": "king",
+      "say": "Harlow, is it? I remember a petition from a man of your name. The Company thinks you are nobody; I have my own opinion, and it is not the Company's.",
+      "en": "Harlow, is it? I remember a petition from a man of your name. The Company thinks you are nobody; I have my own opinion, and it is not the Company's.",
+      "zh": "哈洛？是他嗎。我記得一份同名之人的請願書。公司認為你無足輕重；我自有我的看法，而且與公司不同。"
+     }
+    }
+   ],
+   "ask": true,
+   "askNext": "countinghouse",
+   "royalCourt": true,
+   "panel": "court",
+   "voice": "king",
+   "say": [
+    "China. Mr Dundas fits out the fleet for Pekin this summer. You wish to ride the same wake, sir, at your own charge?"
+   ],
+   "map": null,
+   "sim": [
+    {
+     "role": "harlow",
+     "say": "Your Majesty, I pay my respects. I am John Harlow, a London merchant, and I ask leave to speak.",
+     "en": "Your Majesty, I pay my respects. I am John Harlow, a London merchant, and I ask leave to speak.",
+     "zh": "陛下，哈洛向您請安。我是倫敦商人約翰・哈洛，懇請陛下容我稟告。"
+    },
+    {
+     "role": "king",
+     "say": "You may speak, Mr Harlow. I understand you wish to travel with the embassy to China.",
+     "en": "You may speak, Mr Harlow. I understand you wish to travel with the embassy to China.",
+     "zh": "哈洛先生，請講。朕聽說你想隨使團前往中國。"
+    },
+    {
+     "role": "dundas",
+     "say": "The Company has cargo to protect, Sire. Mr Harlow is not on the embassy list, and he must answer for his own passage.",
+     "en": "The Company has cargo to protect, Sire. Mr Harlow is not on the embassy list, and he must answer for his own passage.",
+     "zh": "陛下，公司有貨物要照料。哈洛先生不在使團名冊上，船費也須自行承擔。"
+    },
+    {
+     "role": "harlow",
+     "say": "I ask to accompany the fleet and present a gift to the Emperor, at my own expense.",
+     "en": "I ask to accompany the fleet and present a gift to the Emperor, at my own expense.",
+     "zh": "我請求隨船隊同行，自費前往，並向皇帝呈上一件禮物。"
+    },
+    {
+     "role": "king",
+     "say": "Then tell me what you offer that makes this journey worth the Company's trouble.",
+     "en": "Then tell me what you offer that makes this journey worth the Company's trouble.",
+     "zh": "那麼請說說，你能提出甚麼，值得公司為這趟旅程費心。"
+    }
+   ],
+   "t": "I. St James's Palace",
+   "zh": "一 · 聖詹姆士宮",
+   "text": "The yeomen admit you to the wainscot's end, beneath the chandelier. George III sets down his chocolate and reads your petition; Mr Dundas watches from beside the King's chair.",
+   "textZh": "衛士放你入去，立於牆板之末、吊燈之下。佐治三世放下朱古力，讀過你的請願書；鄧達斯在王座旁邊打量着你。",
+   "choices": [
+    {
+     "label": "Request the King's own letter to the Emperor",
+     "labelZh": "請求英王親筆致中國皇帝的國書",
+     "hint": "The one document no yamen can refuse.",
+     "harlow": "Your Majesty, a letter from you would open the road to the Emperor.",
+     "harlowZh": "陛下，若得陛下國書，覲見皇帝之路便能打開。",
+     "kingSay": "A letter can be written, Mr Harlow. But what do you propose to offer?",
+     "kingEn": "A letter can be written, Mr Harlow. But what do you propose to offer?",
+     "kingZh": "哈洛先生，國書可以寫。但你打算提出甚麼？",
+     "dundasSay": "A royal letter would ease the introduction, Sire, but it cannot pay the ship's expenses.",
+     "dundasEn": "A royal letter would ease the introduction, Sire, but it cannot pay the ship's expenses.",
+     "dundasZh": "陛下，國書能讓引薦容易些，但船費仍得有人支付。",
+     "diff": {
+      "day": 2,
+      "face": 12
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "royalLetter",
+       "value": true
+      },
+      {
+       "op": "log",
+       "en": "The King signed your letter to the Emperor.",
+       "zh": "英王簽署了你致中國皇帝的國書。"
+      }
+     ],
+     "next": "countinghouse"
+    },
+    {
+     "label": "Ask Dundas to put your name on the embassy list",
+     "labelZh": "請鄧達斯把你列入使團名冊",
+     "harlow": "Mr Dundas, please enter my name on the embassy list.",
+     "harlowZh": "鄧達斯先生，請把我的名字列入使團名冊。",
+     "kingSay": "I will not alter the list without the Company's consent.",
+     "kingEn": "I will not alter the list without the Company's consent.",
+     "kingZh": "未得公司的同意，我不會更改名冊。",
+     "dundasSay": "A place on the list is no promise of passage, Mr Harlow. What means do you bring?",
+     "dundasEn": "A place on the list is no promise of passage, Mr Harlow. What means do you bring?",
+     "dundasZh": "列入名冊不等於保證搭船，哈洛先生。你有甚麼資財？",
+     "diff": {
+      "day": 3,
+      "face": 4
+     },
+     "act": [
+      {
+       "op": "if",
+       "branches": [
+        {
+         "cond": {
+          "op": "chance",
+          "p": 50.0
+         },
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "face": 8
+           }
+          },
+          {
+           "op": "log",
+           "en": "A clerk's error, whispered: your name entered the list.",
+           "zh": "一個書記的手誤，低聲講：你的名入了冊。"
+          }
+         ]
+        },
+        {
+         "cond": null,
+         "ops": [
+          {
+           "op": "addF",
+           "d": {
+            "face": -6
+           }
+          },
+          {
+           "op": "log",
+           "en": "Dundas laughed, and did not stop walking.",
+           "zh": "鄧達斯笑了，腳步無停。"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "next": "countinghouse"
+    },
+    {
+     "label": "Praise the Queen instead — the King defers to her",
+     "labelZh": "轉而頌揚王后——英王最聽王后之言",
+     "cost": 20,
+     "harlow": "Her Majesty the Queen has long supported learning. I hope she may remember my petition.",
+     "harlowZh": "王后陛下素來支持學問。我盼她能記得我的請願。",
+     "kingSay": "The Queen will hear your petition, sir. My question remains: what do you offer?",
+     "kingEn": "The Queen will hear your petition, sir. My question remains: what do you offer?",
+     "kingZh": "王后會聽你的請願，先生。但我的問題仍是：你能提出甚麼？",
+     "dundasSay": "The Queen's favour is gracious, but the Company still needs a workable proposal.",
+     "dundasEn": "The Queen's favour is gracious, but the Company still needs a workable proposal.",
+     "dundasZh": "王后的恩典令人感激，但公司仍需要可行的方案。",
+     "diff": {
+      "day": 2,
+      "face": 6
+     },
+     "act": [
+      {
+       "op": "log",
+       "en": "The Queen remembered the polite merchant. The King followed.",
+       "zh": "王后記住了這個有禮的商人。英王跟著也記住了。"
+      }
+     ],
+     "next": "countinghouse"
+    }
+   ]
+  },
+  "wharf1": {
+   "simIf": [
+    {
+     "cond": {
+      "op": "cmp",
+      "field": "face",
+      "cmp": ">=",
+      "value": 40
+     },
+     "turn": {
+      "role": "comprador",
+      "say": "Master Harlow! Your honour first today, sir — the books are for the common sort. Will your honour sit?",
+      "en": "Master Harlow! Your honour first today, sir — the books are for the common sort. Will your honour sit?",
+      "zh": "哈洛先生！今日先生行先——簿子留返畀common嘅人坐。先生坐唔坐？"
+     }
+    }
+   ],
+   "companions": [
+    {
+     "who": "The boatswain",
+     "whoZh": "水手長",
+     "what": "Send him ashore for fresh greens and lime juice — the best cure for the road ahead",
+     "whatZh": "讓他上岸買鮮菜同檸檬汁——北行路上最實用的一味藥",
+     "cost": 30,
+     "costText": "30両",
+     "diff": {
+      "health": 8
+     },
+     "text": "He came back with two crates of greens and a lime barrel, and the whole boat smells of health.",
+     "textZh": "他帶回兩箱菜同一桶檸檬汁，成條船都聞到健康味。"
+    }
+   ],
+   "ask": true,
+   "askNext": "wharf2",
+   "road": true,
+   "map": [
+    95,
+    530
+   ],
+   "t": "XIV. Loading at the Anchorage",
+   "zh": "十四 · 錨地裝載",
+   "ship": "auto",
+   "sim": [
+    {
+     "role": "comprador",
+     "say": "Master Harlow, tribute cases finish enter the book. How much silver go aboard, and how much stay in my godown?",
+     "en": "Master Harlow, the tribute cases are entered. How much silver goes aboard, and how much stays in my godown?",
+     "zh": "哈洛先生，貢箱已經登記。多少銀兩上船，多少留在我的貨倉？"
+    },
+    {
+     "role": "macartney",
+     "say": "You are the merchant who meant to travel with my embassy. I am Macartney. My lordship's Company has sealed the wagons, and I find them unpersuadable — but there is a place on my flagship for a man with nerve, and I could use one.",
+     "en": "You are the merchant who meant to travel with my embassy. I am Macartney. My lordship's Company has sealed the wagons, and I find them unpersuadable — but there is a place on my flagship for a man with nerve, and I could use one.",
+     "zh": "你就是那個想搭我的使團北上的商人。我是馬戛爾尼。公司把車門封死了，勸不動——不過我的旗艦上還有一個位子，留給有膽識的人；我正缺一個。"
+    },
+    {
+     "role": "sailor",
+     "say": "Chop-chop, sir! Tide is turning. We cannot keep the lighter waiting.",
+     "en": "Chop-chop, sir! Tide is turning. We cannot keep the lighter waiting.",
+     "zh": "快些，先生！潮水要轉了，駁船等不得。"
+    }
+   ],
+   "text": "Below the factory stairs, chop-boats and lighters crowd the anchorage. Coolies chant as they carry your tribute cases up the gangway plank by plank; the comprador ticks each piece in his ledger with a wet thumb — 'Chop-chop, siro! Tide no wait-ee!'\n\nAlongside, the ambassador's squadron lies at anchor: Lord Macartney's flagship, with the embassy presents in crates of his own — a planetarium, telescopes, clocks, Wedgwood. A lord in a plain coat walks the quay alone, and stops at your cases.\n\nLast comes the question every captain asks: how much silver travels in the ship's safe — and how much stays ashore with Master Punqua?",
+   "textZh": "商館石級之下，舢板與駁船擠滿錨地。苦力喊着號子，把貢箱沿跳板一級級抬上去；買辦以濕拇指逐件在簿上勾訖——「Chop-chop，老爺！潮水不等得！」\n\n旁邊泊着大使的艦隊：馬戛爾尼勳爵的旗艦，艙裏是使團自己的禮物——一座天象儀、幾副望遠鏡、座鐘、威基伍德瓷器。一位身穿便服的勳爵獨自沿着碼頭走來，在你的貢箱前停下。\n\n最後一問，是每位船長都要問的：紋銀多少上船入鐵櫃，多少留在岸上潘啟官處？",
+   "choices": [
+    {
+     "label": "All of it aboard — 500 taels in the ship's safe",
+     "labelZh": "全數上船——五百両入船上鐵櫃",
+     "diff": {},
+     "act": [
+      {
+       "op": "set",
+       "field": "silverAboard",
+       "value": 1
+      }
+     ],
+     "next": "wharf2"
+    },
+    {
+     "label": "Half aboard, half in Punqua's godown",
+     "labelZh": "一半上船，一半存潘家貨倉",
+     "diff": {},
+     "act": [
+      {
+       "op": "set",
+       "field": "silverAboard",
+       "value": 0.5
+      }
+     ],
+     "next": "wharf2"
+    },
+    {
+     "label": "Bank everything with Punqua — 25 taels commission",
+     "labelZh": "全數寄存潘啟官處——佣金二十五両",
+     "cost": 25,
+     "diff": {},
+     "act": [
+      {
+       "op": "set",
+       "field": "silverAboard",
+       "value": 0
+      },
+      {
+       "op": "log",
+       "en": "All silver banked with the Cohong.",
+       "zh": "紋銀全數寄存公行。"
+      }
+     ],
+     "next": "wharf2"
+    },
+    {
+     "label": "Bow to Lord Macartney — ask him to carry your petition",
+     "labelZh": "向馬戛爾尼勳爵行禮——請他代遞呈文",
+     "diff": {
+      "face": 4
+     },
+     "act": [
+      {
+       "op": "set",
+       "field": "macartney",
+       "value": true
+      },
+      {
+       "op": "log",
+       "en": "Lord Macartney hears your petition at the quay.",
+       "zh": "馬戛爾尼勳爵在碼頭聽了你的呈文。"
+      }
+     ],
+     "next": "macartneyQuay"
+    },
+    {
+     "label": "Hire a lighter to run the tide after dark",
+     "labelZh": "花錢僱一條舢板趁夜趕潮",
+     "hint": "The tide can be read, but only by someone who has read it before.",
+     "hintZh": "潮可以睇，但要睇過潮的人先睇得明。",
+     "gamble": {
+      "odds": 66,
+      "stake": "a case of glass and a night of sleep",
+      "win": {
+       "diff": {
+        "favor": 6,
+        "face": 4,
+        "health": -4
+       },
+       "text": "The lighter ran the tide and came back with your last case — and with the tide's whole talk about you.",
+       "textZh": "舢板趁潮而回，連最後一箱都帶了回來——連同整條碼頭關於你的說話。"
+      },
+      "lose": {
+       "diff": {
+        "silver": -40,
+        "health": -8,
+        "face": -3
+       },
+       "text": "The tide turned before the lighter did. A case of glass is somewhere under the mud, and so is your night's sleep.",
+       "textZh": "潮早轉了，舢板未返。一箱玻璃埋在泥下，你的一夜覺也一樣。"
+      }
+     },
+     "next": null
+    }
+   ]
+  }
+ }
+}
