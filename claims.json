@@ -1,0 +1,240 @@
+{
+ "cutoff": {
+  "in_scene_until": "1793-09-14",
+  "attested_until": "1793-12-31",
+  "rule": "The game's present ends with the audience of 14 September 1793. A claim dated after attested_until may only appear as retrospective background (histNote in the endings), never as something a character knows or does. Anything later than in_scene_until that is not retrospective is a defect.",
+  "grades": {
+   "據": "attested — a named source says so, with a locator",
+   "推斷": "inferred — reconstructed from attested material; needs a basis and no claim of certainty",
+   "設": "dramatised — invented for play; must be flagged and kept out of the historical notes"
+  }
+ },
+ "claims": [
+  {
+   "id": "macartney-audience",
+   "grade": "據",
+   "claim_zh": "馬戛爾尼使團於乾隆五十八年八月十三日（1793 年 9 月 14 日）在熱河萬樹園御帳覲見乾隆皇帝。",
+   "claim_en": "The Macartney embassy was received by the Qianlong Emperor in the great tent at Ch'eng-te on 14 September 1793.",
+   "locator": "Staunton 1797, vol. 2, ch. 9 (the audience of 14 September)",
+   "date": "1793-09-14",
+   "nodes": [
+    "aud1",
+    "aud2",
+    "aud3",
+    "endA",
+    "endB"
+   ]
+  },
+  {
+   "id": "kowtow-compromise",
+   "grade": "據",
+   "claim_zh": "叩頭之爭以折衷了結：馬戛爾尼如見本國君主般屈一膝，未行三跪九叩。",
+   "claim_en": "The kowtow was compromised: Macartney knelt on one knee, as before his own king, and did not perform the three kneelings and nine prostrations.",
+   "locator": "Macartney, Journal (Cranmer-Byng 1962), ch. 9",
+   "date": "1793-09-14",
+   "nodes": [
+    "kowtow",
+    "peking",
+    "endB"
+   ]
+  },
+  {
+   "id": "edict-refusal",
+   "grade": "據",
+   "claim_zh": "乾隆敕諭英王：天朝物產豐盈，無所不有；所請添口岸、舟山設棧、京師駐使，一概不准。",
+   "claim_en": "The Qianlong edict to George III refused every request — more ports, a store-house at Chusan, a resident at Peking — declaring the empire lacked nothing.",
+   "locator": "Qianlong edict to George III, 3 October 1793, repr. 《掌故叢編》 (1928), vol. 1, doc. 1",
+   "date": "1793-10-03",
+   "nodes": [
+    "aud2",
+    "endA",
+    "endB"
+   ]
+  },
+  {
+   "id": "tribute-album",
+   "grade": "據",
+   "claim_zh": "《職貢圖》把英吉利國夷人畫成「國頗富，男子多蓄髮鬚，出行則加大衣，以金鑽合貯鼻煙自隨」。",
+   "claim_en": "The Qing tribute album (職貢圖) fixes 'the Englishman' as rich, bearded, and carrying a snuff-box of gold and diamonds.",
+   "locator": "Qing court atelier, 職貢圖, 4 vols., 1751–1790 (National Palace Museum, Taipei), English entry",
+   "date": "1761-01-01",
+   "nodes": [
+    "intro",
+    "endD",
+    "dead"
+   ]
+  },
+  {
+   "id": "canton-system",
+   "grade": "據",
+   "claim_zh": "乾隆二十二年（1757）起，西洋貿易限於廣州一口，經公行與粵海關進行。",
+   "claim_en": "From 1757 Western trade was confined to Canton, conducted through the Cohong under the Hoppo.",
+   "locator": "Van Dyke 2005, ch. 1 (pp. 12–18)",
+   "date": "1757-01-01",
+   "nodes": [
+    "canton",
+    "viceroy",
+    "endA"
+   ]
+  },
+  {
+   "id": "cohong-howqua",
+   "grade": "據",
+   "claim_zh": "公行為包攬對外貿易的行商組織；浩官（伍秉鑑）為當時首富商人。",
+   "claim_en": "The Cohong was the licensed merchants' guild that answered for every foreign ship; Howqua (Wu Ping-chien) was the richest merchant of the age.",
+   "locator": "Hummel 1943, Eminent Chinese of the Ch'ing Period, s.v. Wu Ping-chien",
+   "date": "1793-01-01",
+   "nodes": [
+    "canton",
+    "viceroy"
+   ]
+  },
+  {
+   "id": "gifts-inventory",
+   "grade": "據",
+   "claim_zh": "使團貢品包括行星儀、天文望遠鏡、座鐘、威基伍德瓷器與機械器具。",
+   "claim_en": "The embassy's presents included a planetarium, astronomical telescopes, clocks, Wedgwood ware and mechanical instruments.",
+   "locator": "Staunton 1797, vol. 1, ch. 4 (inventory of the presents)",
+   "date": "1793-08-01",
+   "nodes": [
+    "dagu",
+    "chengde"
+   ]
+  },
+  {
+   "id": "poirot-composite",
+   "grade": "設",
+   "claim_zh": "蒲若神父是虛構人物，取材自清宮任事、充當通譯的耶穌會士。",
+   "claim_en": "Father Poirot is invented: a composite of the Jesuits who served as interpreters and clock-makers at the Qing court.",
+   "date": "1793-09-14",
+   "dramatised": true,
+   "in_game_only": true,
+   "nodes": [
+    "peking",
+    "aud1",
+    "aud2",
+    "aud3",
+    "endC"
+   ],
+   "names": [
+    "蒲若",
+    "Poirot"
+   ]
+  },
+  {
+   "id": "harlow-composite",
+   "grade": "設",
+   "claim_zh": "約翰・哈洛是虛構的自由商人，不在馬戛爾尼使團名冊之上。",
+   "claim_en": "John Harlow is invented — a free merchant who is not on the embassy's manifest.",
+   "date": "1792-01-15",
+   "dramatised": true,
+   "in_game_only": true,
+   "nodes": [
+    "intro",
+    "royalCourt",
+    "eic",
+    "passage"
+   ],
+   "names": [
+    "哈洛",
+    "Harlow"
+   ]
+  },
+  {
+   "id": "punqua-composite",
+   "grade": "設",
+   "claim_zh": "潘啟官是虛構人物，取其世的公行通事與買辦之影，非伍浩官本人。",
+   "claim_en": "Master Punqua is invented — an echo of the Cohong's linguists and compradors, not a portrait of Howqua.",
+   "date": "1793-09-01",
+   "dramatised": true,
+   "in_game_only": true,
+   "nodes": [
+    "canton",
+    "viceroy",
+    "endA"
+   ],
+   "names": [
+    "潘啟官",
+    "Punqua"
+   ]
+  },
+  {
+   "id": "victor-cantonese",
+   "grade": "推斷",
+   "claim_zh": "兩廣總督衙門以廣東話議事，洋商一側以洋涇濱英語應對；劇中對白據此重建。",
+   "claim_en": "Business at the Viceroy's yamen ran in Cantonese, with the foreign side answering in pidgin; the dialogue is reconstructed on that basis.",
+   "basis": "Cantonese was the working language of the Liangguang administration and the Canton trade; pidgin vocabulary is attested in Bolton 2003, ch. 3 and Van Dyke 2005, ch. 6. No transcript of such an exchange survives, so the words are ours, the register theirs.",
+   "locator": "Bolton 2003, ch. 3; Van Dyke 2005, ch. 6",
+   "date": "1793-08-01",
+   "nodes": [
+    "viceroy"
+   ]
+  },
+  {
+   "id": "travel-days",
+   "grade": "推斷",
+   "claim_zh": "由廣州北上的海、運河、陸驛三路，劇中分別作五日、十四日、二十日，為遊戲壓縮，非實際日程。",
+   "claim_en": "The three roads north — sea, canal, post road — are given 5, 14 and 20 days in play: a compression of the embassy's months, not its timetable.",
+   "basis": "The embassy's own passage from Canton to the capital took months, not days (Staunton 1797, vol. 2, ch. 5–8). The durations are a game device, chosen so the Day-52 deadline can be won or lost; the proportions (sea fastest, mule slowest) follow the sources.",
+   "locator": "Staunton 1797, vol. 2, ch. 5–8",
+   "date": "1793-07-01",
+   "nodes": [
+    "route",
+    "castoffSea",
+    "castoffCanal",
+    "castoffMule"
+   ]
+  },
+  {
+   "id": "amherst-1816",
+   "grade": "據",
+   "claim_zh": "1816 年阿美士德使團拒絕單膝折衷，未得召見而被遣返。",
+   "claim_en": "In 1816 the Amherst embassy refused even the one-knee compromise and was turned away without an audience.",
+   "locator": "Ellis 1817, Journal of the Late Embassy to China, ch. 1–2",
+   "date": "1816-08-29",
+   "retrospective": true,
+   "allowed_in": [
+    "histNote"
+   ],
+   "nodes": [
+    "endB",
+    "endC",
+    "endD"
+   ]
+  },
+  {
+   "id": "opium-war",
+   "grade": "據",
+   "claim_zh": "一口通商之制維持至鴉片戰爭（1839–1842）。",
+   "claim_en": "The Canton System stood until the Opium War (1839–1842).",
+   "locator": "Morse 1910, The International Relations of the Chinese Empire, vol. 1, ch. 10",
+   "date": "1839-11-03",
+   "retrospective": true,
+   "allowed_in": [
+    "histNote"
+   ],
+   "nodes": [
+    "endA",
+    "endB"
+   ]
+  },
+  {
+   "id": "staunton-1797",
+   "claim_en": "George Staunton's official account of the embassy was published in London in 1797, four years after the audience; the description of the kowtow dispute and of the Ch'eng-te proceedings in the game's note is drawn from it.",
+   "claim_zh": "斯當東（George Staunton）使團官方紀事於 1797 年在倫敦出版，即覲見之後四年；遊戲史註中關於叩頭之爭與承德儀節的敘述，即本於此書。",
+   "date": "1797-01-01",
+   "grade": "據",
+   "retrospective": true,
+   "nodes": [
+    "kowtow"
+   ],
+   "sources": [
+    "George Staunton, An Authentic Account of an Embassy from the King of Great Britain to the Emperor of China (London, 1797)"
+   ],
+   "locator": "Staunton 1797, An Authentic Account, vol. 2, ch. 6–7",
+   "allowed_in": [
+    "histNote"
+   ]
+  }
+ ]
+}
