@@ -1,0 +1,50 @@
+date,stage,step,artefact,metric,value,source
+2026-10-27,1 · 原型 Prototype,寫成單檔網頁遊戲,template.html,大小 / 場次 / 選擇,"3,531,089 B · 27 場 · 57 選擇",檔案日期
+2026-10-27,1 · 原型 Prototype,四項數值、三條路線、六件禮物、六個路上事件、四個結局,template.html,規則,銀 500／面 50／眷 10／體 100 · 期限第 52 日,檔案內容
+2026-10-30,1 · 原型 Prototype,網頁版啟動腳本,start.command,行數,1 個指令,檔案日期
+2026-11-03,1 · 原型 Prototype,語音與翻譯伺服器（macOS say）,tts_server.py,大小,"22,470 B",檔案日期
+2026-11-04,1 · 原型 Prototype,十分鐘簡報（中／英）,"slides.md, slides-en.md",大小,"19,621 B / 18,399 B",檔案日期
+2026-11-03,2 · 擴充版 Expanded build,擴充遊戲：新增 2 場、7 個選擇、秘辛、熱點、法院點簿,index.html,場次 / 選擇,29 場 · 69 選擇,檔案內容
+2026-11-11,2 · 擴充版 Expanded build,簡報啟動腳本,start-reslides.command,行數,1 個指令,檔案日期
+2026-11-25,2 · 擴充版 Expanded build,擴充版定稿,index.html,大小,"4,358,489 B（11-03 為 4,223,050 B）",檔案日期
+2026-11-25,2 · 擴充版 Expanded build,擴充版新增的資料表,index.html,資料表,秘辛 6 · 熱點 8 · 點簿門檻 4 · 結局帶 4 · 數值表 · 語氣詞 · 在地對白,檔案內容
+2026-11-25,2 · 擴充版 Expanded build,對白與翻譯代理,server.js,大小,"15,762 B",檔案日期
+2026-11-16,3 · Godot 移植 Godot port,建立 Godot 專案,godot/project.godot,大小,872 B,檔案日期
+2026-11-17,3 · Godot 移植 Godot port,Godot 版啟動腳本,start-godot.command,行數,1 個指令,檔案日期
+2026-11-18 00:02,3 · Godot 移植 Godot port,移植版自我測試,godot/tests/selftest.gd,大小,"10,700 B",檔案日期
+2026-11-18 10:28,3 · Godot 移植 Godot port,由 template.html 重新抽取故事,godot/data/nodes.json,大小 / 場次,"61,835 B · 27 場 · 57 選擇",檔案日期
+2026-11-18 10:28,3 · Godot 移植 Godot port,面板、圖版、說明、參考、聲音,godot/data/meta.json,大小,"16,204 B",檔案日期
+2026-11-18 10:28,3 · Godot 移植 Godot port,路線圖（折線）,godot/data/map.json,大小,"34,438 B · 3 條路 · 9 座城",檔案日期
+2026-11-18 10:28,3 · Godot 移植 Godot port,歷史圖版與職貢圖畫像,godot/assets/plates/,檔案,11 幅圖版 + 畫像,檔案日期
+2026-11-18 10:41,3 · Godot 移植 Godot port,規則層（數值、選項、路線、結局）,godot/scripts/game.gd,大小,"28,757 B",檔案日期
+2026-11-18 10:52,3 · Godot 移植 Godot port,舞台（頁首、畫像、地圖、圖版、選項、參考）,godot/scripts/main.gd,大小,"44,980 B",檔案日期
+2026-11-18 10:52,3 · Godot 移植 Godot port,自我測試結果,godot/tests/selftest.gd,場次,走訪 27 場 · 57 選擇 · 通過,測試輸出
+2026-11-18 11:24,3 · Godot 移植 Godot port,語音與字幕同步,godot/scripts/voice.gd,改動,started / finished 事件,檔案日期
+2026-11-18 11:36,3 · Godot 移植 Godot port,Web 匯出設定,godot/export_presets.cfg,大小,"1,323 B",檔案日期
+2026-11-18 11:36,3 · Godot 移植 Godot port,中文字體子集化,godot/assets/fonts/ArialUnicode.ttf,大小,23.3 MB → 12.6 MB,tools/subset_font.py
+2026-11-18 11:41,4 · 上線 Deploy,建立 Cloudflare Pages 專案 `blue-vase`,cloudflare,專案,1 個專案,wrangler
+2026-11-18 12:05,4 · 上線 Deploy,一鍵部署腳本,tools/deploy_cloudflare.sh,大小,635 B,檔案日期
+2026-11-18 12:46,4 · 上線 Deploy,建立 Pages 資料夾（wasm 壓縮、Worker、解壓 shim）,tools/build_pages.sh,大小,"1,171 B",檔案日期
+2026-11-18 12:46,4 · 上線 Deploy,繞過 25 MiB 限制,index.wasm.gz,大小,33.7 MiB → 8.0 MiB,建置輸出
+2026-11-18 14:12,4 · 上線 Deploy,遊戲上線,blue-vase.pages.dev,網址,https://blue-vase.pages.dev,部署紀錄
+2026-11-18 17:31,4 · 上線 Deploy,簡報上線,blue-vase-slides.pages.dev,網址,https://blue-vase-slides.pages.dev,部署紀錄
+2026-11-18 12:07,5 · 測試 Tests,登記每條史實,research/claims.json,條目,14 條 — 據 9 · 推斷 2 · 設 3,檔案內容
+2026-11-18 12:08,5 · 測試 Tests,抽取器與交付契約測試,tests/test_extractor.py,測試,8,檔案日期
+2026-11-18 12:08,5 · 測試 Tests,Pages 契約測試,tests/test_pages_contract.py,測試,6,檔案日期
+2026-11-18 13:57,5 · 測試 Tests,無頭瀏覽器審查（7 場）,tools/browser_audit.mjs,結果,7 場 · 0 主控台錯誤 · 0 HTTP 錯誤,執行輸出
+2026-11-18 13:57,5 · 測試 Tests,MCP 瀏覽器循環,tools/mcp_audit.mjs,結果,25 個工具 · 2 條紀錄 · 0 錯誤 · 截圖 663 KB,執行輸出
+2026-11-18 13:59,5 · 測試 Tests,生成架構圖,docs/architecture.html,大小,"18,482 B",檔案日期
+2026-11-18 13:59,6 · 回饋 Feedback,朋友 A：手機字太小 → 精簡版面,godot/scripts/main.gd,修正,設計寬 520 · 側欄收於 ☰ 之後,feedback.md
+2026-11-18 14:09,6 · 回饋 Feedback,朋友 B：無法返回 → 歷史與返回，且不重複派數值,godot/scripts/game.gd,修正,返回後聖眷仍為 20,feedback.md
+2026-11-18 14:12,6 · 回饋 Feedback,兩項修正的回歸測試,tests/e2e/regressions.spec.mjs,測試,4 條,檔案日期
+2026-11-18 15:51,7 · 簡報 Slides,簡報圖片（架構圖、MCP、手機前後）,slides-assets/,檔案,4 張 · 2.0 MB,檔案日期
+2026-11-18 15:52,7 · 簡報 Slides,五分鐘簡報（先英後中）,The_Blue_Vase_Cycles.pptx,大小 / 頁數,6.4 MB · 10 頁 · 10 頁講稿,檔案日期
+2026-11-22 18:24,8 · 凍結 Freeze,發佈 commit、設計論文、證據表,paper/evidence.csv,條目,14 條 — 據 9 · 推斷 2 · 設 3,git b3c8f34
+2026-11-23 23:16,8 · 凍結 Freeze,計劃文件,docs/plan.md,大小,"9,323 B",檔案日期
+2026-11-25 19:06,8 · 凍結 Freeze,設計論文（英文／中文）,paper/design-paper.pdf,大小,"895,677 B / 1,169,552 B",檔案日期
+2026-11-25 19:08,8 · 凍結 Freeze,最後 commit,git,commit 數,4 個：b3c8f34 · 7d3538b · b6cd208 · c27e5ee,git log
+2026-12-16 12:04,9 · 終端版與復原 Terminal & recovery,由 template.html 直接以 Python 遊玩,template_game.py,大小 / 場次,"32,245 B · 27 場",檔案日期
+2026-12-16 12:04,9 · 終端版與復原 Terminal & recovery,終端版測試,tests/test_terminal_game.py,測試,4,檔案日期
+2026-12-16 13:10,9 · 終端版與復原 Terminal & recovery,找回 template.html 缺少的資料,template.recovered.html,大小,"3,556,785 B（+183 行，0 行刪改）",檔案日期
+2026-12-16 13:10,9 · 終端版與復原 Terminal & recovery,匯出復原資料,recovered/lost-data.json,大小,"69,300 B",檔案日期
+2026-12-16 13:14,9 · 終端版與復原 Terminal & recovery,全套測試,pytest / vitest / playwright,測試,32 / 10 / 12 — 全部通過,執行輸出
