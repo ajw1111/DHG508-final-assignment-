@@ -15,7 +15,7 @@
 
 **Live:** <https://blue-vase.pages.dev> — a Godot 4.3 web build.
 
-**Design paper:** [English](paper/design-paper-4p.pdf) · [中文](paper/design-paper-4p-zh.pdf) · source in
+**Design paper:** [English](paper/design-paper-4p.pdf) · source in
 [`paper/main.tex`](paper/main.tex) and [`paper/main-zh.tex`](paper/main-zh.tex) ·
 evidence in [`paper/evidence.csv`](paper/evidence.csv).
 
