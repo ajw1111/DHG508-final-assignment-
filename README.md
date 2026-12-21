@@ -16,8 +16,7 @@
 Only the pre-class work about this game: the ten-minute class presentation of 4 November 2026,
 in Chinese and English; see [`coursework/`](coursework/README.md).
 
-只保留與本遊戲有關的課前作業：2026 年 11 月 4 日的十分鐘課堂簡報。
-
+Also the data ledger
 ## This release
 
 **Live:** <https://blue-vase-dev.pages.dev> — a Godot 4.3 web build (the same build at <https://blue-vase.pages.dev>).
