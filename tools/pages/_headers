@@ -1,0 +1,12 @@
+/index.html
+  Cache-Control: no-cache
+
+/index.pck
+  Cache-Control: public, max-age=60
+
+/index.js
+  Cache-Control: public, max-age=600
+
+/index.wasm.gz
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/wasm
