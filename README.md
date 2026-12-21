@@ -4,10 +4,11 @@
 
 | What | Link |
 |---|---|
-| **Play the game** | <https://blue-vase-dev.pages.dev> · <https://blue-vase.pages.dev> |
+| **Play the game** | <https://blue-vase-dev.pages.dev> 
 | **Build record** | [`record/`](record/README.md) · [`docs/RECORD.md`](docs/RECORD.md) |
 | **Data ledger** | [`DATA-LEDGER.md`](DATA-LEDGER.md) · [table](docs/data-ledger.csv) |
 | **Coursework** | [`coursework/`](coursework/README.md) — the Blue Vase class presentation |
+|**Paper:** |[four pages, English](paper/design-paper-4p.pdf) ·
 
 ## Coursework
 
@@ -19,7 +20,7 @@ Also the data ledger
 
 **Live:** <https://blue-vase-dev.pages.dev> — a Godot 4.3 web build (the same build at <https://blue-vase.pages.dev>).
 
-**Design paper:** [four pages, English](paper/design-paper-4p.pdf) · source in
+**Paper:** [four pages, English](paper/design-paper-4p.pdf) · source in
 [`paper/main.tex`](paper/main.tex) · evidence in [`paper/evidence.csv`](paper/evidence.csv).
 
 The deployed game is the Godot port in `godot/`. It is built from the
