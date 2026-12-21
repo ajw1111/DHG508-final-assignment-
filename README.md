@@ -5,8 +5,6 @@
 | What | Link |
 |---|---|
 | **Play the game** | <https://blue-vase-dev.pages.dev> · <https://blue-vase.pages.dev> |
-| **Slides** | <https://blue-vase-slides.pages.dev> |
-| **Design paper** | [four pages, English](paper/design-paper-4p.pdf) |
 | **Build record** | [`record/`](record/README.md) · [`docs/RECORD.md`](docs/RECORD.md) |
 | **Data ledger** | [`DATA-LEDGER.md`](DATA-LEDGER.md) · [table](docs/data-ledger.csv) |
 | **Coursework** | [`coursework/`](coursework/README.md) — the Blue Vase class presentation |
