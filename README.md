@@ -1,37 +1,51 @@
-# DHG508-final-assignment-
-
 # The Blue Vase
 
 ## Links
 
 | What | Link |
 |---|---|
-| **Play the game** | <https://blue-vase.pages.dev> |
+| **Play the game** | <https://blue-vase-dev.pages.dev> · <https://blue-vase.pages.dev> |
 | **Slides** | <https://blue-vase-slides.pages.dev> |
-| **Design paper** | [English](paper/design-paper-4p.pdf) 
+| **Design paper** | [four pages, English](paper/design-paper-4p.pdf) |
 | **Build record** | [`record/`](record/README.md) · [`docs/RECORD.md`](docs/RECORD.md) |
+| **Data ledger** | [`DATA-LEDGER.md`](DATA-LEDGER.md) · [table](docs/data-ledger.csv) |
+| **Coursework** | [`coursework/`](coursework/README.md) — the Blue Vase class presentation |
+
+## Coursework
+
+Only the pre-class work about this game: the ten-minute class presentation of 4 November 2026,
+in Chinese and English; see [`coursework/`](coursework/README.md).
+
+只保留與本遊戲有關的課前作業：2026 年 11 月 4 日的十分鐘課堂簡報。
 
 ## This release
 
-**Live:** <https://blue-vase.pages.dev> — a Godot 4.3 web build.
+**Live:** <https://blue-vase-dev.pages.dev> — a Godot 4.3 web build (the same build at <https://blue-vase.pages.dev>).
 
-**Design paper:** [English](paper/design-paper-4p.pdf) · source in
-[`paper/main.tex`](paper/main.tex) and [`paper/main-zh.tex`](paper/main-zh.tex) ·
-evidence in [`paper/evidence.csv`](paper/evidence.csv).
+**Design paper:** [four pages, English](paper/design-paper-4p.pdf) · source in
+[`paper/main.tex`](paper/main.tex) · evidence in [`paper/evidence.csv`](paper/evidence.csv).
 
-The deployed game is the Godot port in `godot/`. It follows the 27-scene
-prototype `template.html`: 27 scenes, 57 choices, four counters, a 52-day
-deadline, three routes north and four endings. The sections below this one
-document the **legacy single-file prototype** (`index.html`), which is kept
-because the extractor and the data-parity tests read it; it is not what the
-live site serves.
+The deployed game is the Godot port in `godot/`. It is built from the
+29-scene page `index.html` and carries everything that page has: 29 scenes,
+69 choices, four counters, a 52-day deadline, three routes north and four
+endings, plus the picture hotspots, the six secrets, the errands you can send
+a companion on, the side bets with their odds stated in advance, the court's
+ledger of the next threshold, the conditional lines in four scenes, and the
+free-answer box that reads the tone of a sentence you type. The court, East
+India House, the yamen and the tent can each be seen three ways — first-person,
+bird's-eye or as a scroll — with a switch above the picture. While a line is
+spoken, a dashed ring and a name mark the figure who says it on the
+first-person plate, and a subtitle under the picture repeats the line, so
+Qianlong and the Viceroy are never a voice without a face. The earlier
+27-scene prototype `template.html` is kept only as the source of the terminal
+port and the legacy pages; it is not what the live site serves.
 
 ### Repository map
 
 ```
 .
 ├── godot/                  # the game: scripts, data, scenes, assets, self-test
-│   ├── data/               #   nodes.json (27×57), meta.json, map.json
+│   ├── data/               #   nodes.json (29×69), meta.json, map.json
 │   └── tests/selftest.gd   #   walks the whole story graph
 ├── docs/
 │   ├── plan.md             # scope, Q&A, architecture, release freeze
@@ -52,19 +66,19 @@ live site serves.
 
 ```sh
 # play the deployed build
-open https://blue-vase.pages.dev
+open https://blue-vase-dev.pages.dev
 
 # run locally (exported build, no Godot install needed)
 node tools/serve_pages.mjs godot/build/pages 8111
 # then open http://127.0.0.1:8111
 
-# data + history tests (28)
+# data + history tests (32)
 python3 -m pytest tests -q
 
 # deployment contract tests (10)
 npm run test:web
 
-# browser tests (12)
+# browser tests (14)
 npx playwright test
 
 # Godot story-graph self-test (needs Godot 4.3)
@@ -72,7 +86,7 @@ npx playwright test
 
 # rebuild and redeploy
 bash tools/build_pages.sh
-npx wrangler pages deploy godot/build/pages --project-name blue-vase --commit-dirty=true
+npx wrangler pages deploy godot/build/pages --project-name blue-vase-dev --commit-dirty=true
 
 # live audit (7 scenes, console/page/HTTP errors)
 npm run audit:browser
@@ -85,17 +99,9 @@ python3 paper/make_evidence_table.py        # CSV → evidence-table.tex
 cd paper && xelatex main.tex && biber main && xelatex main.tex && xelatex main.tex
 ```
 
-The English paper is compiled with XeLaTeX because of the Chinese entries and
-uses `biblatex-chicago` with Biber. On Overleaf, set **Compiler → XeLaTeX** and
-upload the contents of `paper/` (or `paper/dhg508-overleaf.zip`).
-
-The Chinese edition (`main-zh.tex`) sets `fontset=none` and uses the AR PL
-Mingti2L Big5 and AR PL KaitiM Big5 faces from the TeX Live `arphic-ttf`
-package, so it needs no system fonts and compiles on Overleaf. Build it with:
-
-```sh
-cd paper && xelatex main-zh.tex && biber main-zh && xelatex main-zh.tex && xelatex main-zh.tex
-```
+The paper is compiled with XeLaTeX because of the Chinese entries and uses
+`biblatex-chicago` with Biber. On Overleaf, set **Compiler → XeLaTeX** and upload
+the contents of `paper/`.
 
 ## The game
 
@@ -415,13 +421,14 @@ Wikimedia Commons, public domain. The scene itself is set in January 1792.
 
 ## Play it in a terminal (Python)
 
-`template_game.py` reads `template.html` and plays the same game in a terminal:
-the 27 scenes, the four counters, the roads north, the free-answer box, the
-audience and the four endings.
+`template_game.py` reads `template.html` and plays the 27-scene prototype in a
+terminal: the four counters, the roads north, the free-answer box, the audience
+and the four endings. The deployed 29-scene build is read from `index.html` by
+`tools/extract_index_data.py`.
 
 ```bash
 python3 template_game.py              # play
-python3 template_game.py --lang zh    # Chinese scene text
+python3 template_game.py --lang zh    # read the scenes in Chinese
 python3 template_game.py --auto       # walk the story, for a smoke test
 ```
 
@@ -441,3 +448,4 @@ is the index, `record/index.csv` the same table for a spreadsheet, and
 ```bash
 python3 tools/make_record.py
 ```
+
