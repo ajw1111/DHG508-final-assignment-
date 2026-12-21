@@ -1,0 +1,322 @@
+\documentclass[10pt,a4paper]{article}
+
+% ---------------------------------------------------------------- preamble --
+\usepackage[fontset=fandol]{ctex}
+\usepackage[margin=2.05cm]{geometry}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage[notes, backend=biber, autolang=other, isbn=false]{biblatex-chicago}
+\addbibresource{references.bib}
+
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.15em,topsep=0.2em}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.1em}{0.45em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small The Blue Vase}
+\fancyhead[R]{\small DHG508 · design paper}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\newcommand{\grade}[1]{\textsf{#1}}
+
+\begin{document}
+
+% ------------------------------------------------------------------- title --
+\begin{center}
+  {\LARGE\bfseries The Blue Vase}\\[0.35em]
+  {\large A playable argument about the Macartney embassy, 1793}\\[0.8em]
+  {\normalsize Alex Wong \quad·\quad DHG508 \quad·\quad 25 November 2026}\\[0.4em]
+  {\small \url{https://blue-vase-dev.pages.dev}}
+\end{center}
+
+\vspace{0.4em}
+
+\section{Abstract}
+
+This paper takes the failure of the Macartney embassy of 1793 as a case and
+turns it into a game, \emph{The Blue Vase} (\url{https://blue-vase-dev.pages.dev}).
+The failure is usually written as a diplomatic verdict. This project looks at
+the months before it: who paid for the presents, who decided which word
+survived translation, who stood surety for a foreign ship. The player is a free
+merchant travelling with the mission, and the game asks him to make the
+ordinary decisions --- protocol, translation, gifts, credit --- through which
+the failure was assembled. The paper sets out the sources and the scholarly
+conversation, the architecture and its three boundaries, the evidence table,
+and the four test layers that keep those boundaries in place.
+
+\section{The Historical Question}
+
+\emph{The Blue Vase} asks whether the failure of the Macartney embassy can be
+seen, day by day, in the ordinary business of protocol, translation,
+gift-giving and credit.
+
+The failure is usually explained in one of two ways. One reads it as a
+collision of two world-views; the other as the moment Qing China turned its
+back on the world. Both turn a long negotiation into a single verdict, and
+both leave out the people who carried it out: the merchant who paid for the
+presents, the interpreter who decided which word would survive the crossing,
+the comprador who stood surety for a foreign ship.
+
+\section{Why a Game}
+
+Writing on the embassy usually stays with the great figures: Macartney, the
+Qianlong Emperor, the two courts, the negotiations, the ritual, the royal
+letter. The merchant who travelled with the mission, the interpreter, the
+comprador appear, if at all, in footnotes. The game changes the position from
+which the story is told. The player is not Macartney but John Harlow, a free
+merchant with the mission, who has to pay for the presents, hear how an
+interpreter carries a sentence across, and watch a comprador stand surety for a
+foreign ship. Seen from there, the embassy's failure is not a single diplomatic
+verdict but the sum of many small decisions --- another way of seeing the
+embassy, and another account of the background and the record. The interface
+carries that position: the game is bilingual, historical terms open as notes at
+the edge of the scene, and the optional voices give interpretation a sound. The
+four counters --- silver, face, favour, health --- are the currencies the
+embassy actually paid in; the fifty-two-day deadline is the calendar of a
+journey that could not wait for the monsoon.
+
+\section{Sources Behind the Scenes}
+
+Each source below is named in full and set against the scene it serves: what it
+records, why the game needs it, and where its evidence stops.
+
+\textbf{George Staunton, \emph{An Authentic Account of an Embassy from the King
+of Great Britain to the Emperor of China} (London: G. Nicol, 1797).} Staunton
+was the embassy's secretary and went the whole way; his book records the
+seating at the audience, the furnishing of the tent and the inventory of
+presents. The tent in the game is rebuilt from those details. The limit is
+equally clear: the account was written for publication and makes the embassy
+look dignified, softening its sulks and misreadings.\nocite{staunton1797}
+
+\textbf{George Macartney, \emph{An Embassy to China: Being the Journal Kept by
+Lord Macartney during His Embassy to the Emperor Ch'ien-lung, 1793--1794}, ed.
+J. L. Cranmer-Byng (London: Longmans, 1962).} The journal is more private than
+Staunton's: Macartney records how he retreated to one knee over the kowtow, and
+how the mission argued about the compromise. The
+game's choice of ``how far do you kneel'' comes from here. It also shows that
+even the British side told the same event in several ways.\nocite{macartney1962}
+
+\textbf{Qianlong, \emph{Edict to King George III}, 3 October 1793, repr. in
+\emph{Zhangu congbian} (Beijing: Gugong Bowuyuan, 1928).} Issued three weeks after the audience,
+the edict fixes the decision in the court's own rhetoric: nothing is granted,
+the empire lacks nothing. It is a verdict, not a record of negotiation. The endings take their tone from it, and the player can change the
+process but not the answer. Because it postdates the audience, it belongs to the
+notes.\nocite{qianlong1793}
+
+\textbf{The Qing court atelier, \emph{職貢圖 / Zhigongtu: Album of Tribute
+Peoples} (Taipei: National Palace Museum, 1751--1790).} The album turns each
+people into a type, and the Englishman is rich, bearded and never far from his
+snuff-box. This is not a portrait of a person but a way of looking. The
+prologue opens on that image, so the player begins as someone being looked at,
+and the failure ending returns to the same plate.\nocite{zhigongtu}
+
+\textbf{Paul A. Van Dyke, \emph{The Canton Trade: Life and Enterprise on the
+China Coast, 1700--1845} (Hong Kong: Hong Kong University Press, 2005).} Van Dyke
+describes the Canton trade as a working system of security merchants, fees and
+customs procedure, not as a closed door. The
+haggling on market day, the payment that buys an escort and the Cohong's
+surety all rest on that description; without it the factories would be
+scenery.\nocite{vandyke2005}
+
+\textbf{Arthur W. Hummel, \emph{Eminent Chinese of the Ch'ing Period}
+(Washington: Library of Congress, 1943), s.v. Wu Ping-chien.} The entry gives
+Howqua's firm, fortune and his part in standing surety for foreign ships and
+paying their duties. Punqua is invented, but without this merchant background
+he would be a convenience. The same material shows how the comprador and the
+linguist grew up in the gaps of the system.\nocite{hummel1943}
+
+\textbf{Kingsley Bolton, \emph{Chinese Englishes: A Sociolinguistic History}
+(Cambridge: Cambridge University Press, 2003).} Bolton reconstructs the
+vocabulary of Canton jargon and its interpreters: how chin-chin, maskee and
+chop-chop crossed the counter, and who translated for whom. That is why translation is a mechanism in the game; the player speaks
+English and is answered in Cantonese or pidgin, always through someone
+else.\nocite{bolton2003}
+
+\textbf{James L. Hevia, \emph{Cherishing Men from Afar: Qing Guest Ritual and
+the Macartney Embassy of 1793} (Durham, NC: Duke University Press, 1995).}
+Hevia reads the audience as Qing guest ritual: two empires disagreeing about
+how sovereignty should be seen. Refusal is not ignorance but another logic of
+ceremony. The game therefore counts face and favour separately: face is how
+others see you, favour is how the Emperor sees you, and the two can rise or
+fall together.\nocite{hevia1995}
+
+\textbf{Henrietta Harrison, ``The Qianlong Emperor's Letter to George III and
+the Early-Twentieth-Century Origins of Ideas about Traditional China's Foreign
+Relations'', \emph{American Historical Review} 122 (2017): 680--701.} Harrison traces how
+the edict became a symbol of closure only in the twentieth century — a later
+reading, not the language of 1793. The cutoff rule follows
+from her argument: nobody inside a scene may know what came later, and only a
+note may look back.\nocite{harrison2017}
+
+\textbf{Henry Ellis, \emph{Journal of the Late Embassy to China} (London: John
+Murray, 1817).} Ellis records the Amherst embassy of 1816, which refused even
+the one-knee compromise and was not received at all. Set beside 1793, the
+compromise narrows: courtesy that once bought an audience could not buy one
+twenty-three years later.\nocite{ellis1817}
+
+\textbf{Hosea Ballou Morse, \emph{The International Relations of the Chinese
+Empire}, 3 vols. (London: Longmans, Green, 1910), vol. 1.} Morse narrates the
+Opium War and the settlement that ended the Canton system. The game's failure
+is therefore not an ending: the system broke only twenty-four years later, and
+nothing was added to the ledger in 1793.\nocite{morse1910}
+
+\section{Three Boundaries: Time, Evidence, Mechanism}
+
+The game is built in Godot 4.3 with GDScript. A data extractor turns the
+original single-file prototype into three JSON files: \texttt{nodes.json} (29
+scenes and 69 choices), \texttt{meta.json} (panels, references, voices, gifts)
+and \texttt{map.json} (three routes, nine places, ten stops). A single
+autoload, \texttt{Game}, owns the state; \texttt{main.gd} builds the stage and
+the choices; \texttt{map\_view.gd} and \texttt{plate\_view.gd} draw the journey
+and the plates; \texttt{voice.gd} and \texttt{sound.gd} handle the optional
+audio. The whole runtime is exported for the web and deployed to Cloudflare
+Pages. Because the exported WebAssembly is about 34\,MB and Pages caps a single
+file at 25\,MiB, the build gzips the wasm to roughly 8\,MB, serves it through a
+small Worker, and inserts a decompression shim into \texttt{index.html}. The
+shim tests the gzip magic bytes rather than the \texttt{Content-Encoding}
+header, because Cloudflare removes that header at the edge. The font is
+subset too: 23\,MB down to 12.6\,MB, with every glyph the story needs and
+nothing more.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\linewidth]{schematic.png}
+  \caption{Figure 1 · How the game is built and how it runs: sources feed the
+  extractor and the font subset, the Godot runtime is exported for the web, and
+  the four gates on the right are the test layers of section~7.}
+  \label{fig:schematic}
+\end{figure}
+
+Three boundaries are written into the code, not merely declared. The first is
+time, stopped on 14 September 1793: that is the morning of the audience at
+Ch'eng-te, and the end of the journey, since London, Canton and the road north
+are all aimed at it. Leaving the game's present there puts everything after it
+outside the time a player can live through: the edict issued in October,
+Amherst in 1816 and the Opium War of 1839--42 may appear only in the
+retrospective note that closes an ending. A test scans every scene for later
+years and fails the build if one appears. The second is
+epistemic: every historical claim is graded \grade{據} (attested, with a dated
+locator), \grade{推斷} (inferred from attested material, with a stated basis)
+or \grade{設} (dramatised, invented for play). Invented characters may not
+appear in a historical note; a test checks their names against every note. The
+third is mechanical: the game does not simulate the Qing economy or offer an
+open world. A typed answer is read for tone, answered in character, allowed to
+produce one small consequence, and then returned to the main line. That
+constraint is what keeps a generative feature from swallowing the history.
+
+\section{Claims and Their Limits}
+
+Table~\ref{tab:evidence} is generated from \texttt{paper/evidence.csv} by
+\texttt{paper/make\_evidence\_table.py}; the LaTeX is never typed by hand. Its
+five columns state the claim, the evidence behind it, the locator, its grade,
+and the limit of what the evidence can support. The \emph{limit} column is the
+most important one: it records what a source cannot be made to say. A claim
+graded \grade{據} must name a source and a chapter, volume or page; a claim
+graded \grade{推斷} must state its basis and may not use the language of
+certainty; a claim graded \grade{設} must be flagged as invented and kept out
+of the historical notes. The same CSV is the game's research register, so the
+paper and the playable build cannot drift apart without the tests noticing.
+
+\input{evidence-table.tex}
+
+\section{Verification \& Playtesting}
+
+The project is checked by four test layers. The first is Python: 28 tests check
+that the committed data still matches the page (29 scenes, 69 choices),
+that every scene in the graph is reachable, that the font contains every glyph
+the story needs, and that the evidence register obeys the rules of section~5
+--- every \grade{據} claim carries a dated locator, every \grade{推斷} claim a
+basis, and no \grade{設} name appears in a historical note. The second is
+Vitest: 10 tests cover the Worker, the gzip shim and the 25\,MiB limit, so the
+workaround cannot quietly regress. The third is a headless Godot
+self-test that walks all 29 scenes, resolves every choice, and exercises the
+answer flow, the yamen, the three routes, the deadline, the gifts, death and
+restart. The fourth is Playwright: 14 browser tests load the deployed build,
+drive it with the keyboard, switch language, reach Canton, check that an
+ending's retrospective note may mention 1816 while the scene in front of the
+player may not, and confirm that the page still works when no voice server is
+reachable.
+
+Two external testers changed the build. Tester~A opened the site on a phone
+and found the text too small to read, the right-hand column cut off and the
+header controls overlapping. The diagnosis was a 1440-pixel design being
+scaled to a 390-pixel screen. The fix was a compact mode with a 520-unit
+design width, a collapsible side column and short labels, and it is locked by a
+regression test that asserts a readable minimum width and a hidden side column
+at 390$\times$844. Tester~B tried to go back after an expensive choice and
+found that the game only moved forward. The fix added a scene history and a
+back button (and the \texttt{B} key) that returns without re-running a scene's
+entry effects, so a favour bonus cannot be paid twice; another regression test
+reproduces the exact case. A final audit found one more case of the same
+problem: the references panel still had a fixed 640-pixel card and was clipped
+on a phone; it now takes the width of the screen and scrolls inside. The tests
+can show that a button works and that no later year slips into a scene. They
+cannot show whether a joke is funny, whether someone meeting the pidgin for the
+first time can read it, or whether an ending feels worth the journey. That
+still takes people in the room.
+
+\section{Post-Mortem}
+
+Looking back, a few things worked. Building from the data rather than from the screen kept
+the port honest: because the scenes, choices and references were extracted
+from the prototype, a mismatch showed up as a failing test rather than as a
+missing line discovered by a player. Treating the tests as gates rather than
+as decoration caught the two bugs the external testers found and then kept
+them fixed. And the gzip-and-Worker solution turned a hard platform limit into
+a build step that is itself tested.
+
+A few things went wrong or drifted. The first build followed the older 27-scene
+\texttt{template.html}, while the fuller \texttt{index.html} already carried
+six secrets, eight picture hotspots, errands, side bets and a court ledger.
+Once the fuller page was confirmed as the one to ship, the extractor was
+repointed at \texttt{index.html}, the missing systems were ported into the
+Godot rules engine and the stage, and each one was given a test: a hotspot
+pays its effect once, a secret is worth two favour, an errand costs its day,
+and a side bet is rolled once and stated in advance. The second was the
+voice server: it worked on a laptop but was unreachable from a public page, so
+the web build now defaults to silence and enables speech only when a voice
+endpoint is supplied. The third was layout: a single unbreakable line set a
+501-pixel minimum width, which broke the phone view, and the references panel
+kept a desktop width after the rest of the interface had become responsive.
+Both were fixed and both now have tests.
+
+The remaining limits are real. Only two people tested the build, both
+informally; there has been no classroom playtest and no test with a
+Chinese-first reader. The page locators in the evidence table are checked
+against published tables of contents and chapter divisions, not against
+physical copies of every book. The tone classifier behind the free-answer box
+is shallow: it can tell deference from defiance, but it cannot tell a good
+joke from a bad one. There is no analytics, so the claim that players
+understand the grading of evidence rests on two conversations rather than on
+data. Finally, the Cantonese in the yamen is written and read, not heard: the
+public build ships without the voice server that would let a Cantonese speaker
+judge it.
+
+The build was made with an AI coding agent (OpenCode) for refactoring, test
+writing and deployment scripts; OpenAI's \texttt{gpt-4o-mini} supplies the
+in-game replies to typed answers when a key is configured, with a local tone
+reader as the fallback; and Playwright MCP with headless Chromium was used for
+the visual audits. The historical judgements, the choice of sources
+and the final wording remain the author's, and the evidence table exists so
+that a reader can check them.
+
+\printbibliography[title={Works Cited}]
+
+\end{document}
