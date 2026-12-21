@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>The Blue Vase · 系統架構</title>
+<style>
+  html,body{margin:0;padding:0;background:#efe4cc;color:#2b2622;
+    font-family:"Palatino","Songti SC","STSong",Georgia,serif}
+  main{max-width:1360px;margin:0 auto;padding:18px}
+  footer{padding:6px 26px 24px;color:#4a423a;font-size:12.5px;line-height:1.7}
+  code{font-family:"SF Mono",Menlo,monospace;font-size:12px;background:#f6efdd;padding:1px 5px;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 1320 1000" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Palatino, Songti SC, STSong, serif">
+<rect width="1320" height="1000" fill="#efe4cc"/>
+<rect x="16" y="16" width="1288" height="968" fill="none" stroke="#2b2622" stroke-width="2"/>
+<text x="40" y="58" font-size="24" fill="#2b2622" text-anchor="start" font-weight="700">The Blue Vase · 藍瓶貢使 — 系統架構 Architecture</text>
+<text x="40" y="82" font-size="13" fill="#4a423a" text-anchor="start" font-weight="400">從一個單檔網頁遊戲，到可在瀏覽器遊玩、有測試守門的 Godot 專案</text>
+<rect x="900" y="40" width="400" height="62" rx="4" fill="#fffaf0" stroke="#2b2622" stroke-width="1"/>
+<text x="912" y="60" font-size="12" fill="#2b2622" text-anchor="start" font-weight="700">史料等級 · grades of evidence</text>
+<rect x="914" y="68" width="16" height="16" rx="3" fill="#a63a2a"/>
+<text x="936" y="81" font-size="12" fill="#2b2622" text-anchor="start" font-weight="700">據</text>
+<text x="936" y="94" font-size="9.5" fill="#4a423a" text-anchor="start" font-weight="400">attested + locator</text>
+<rect x="1042" y="68" width="16" height="16" rx="3" fill="#2f5d84"/>
+<text x="1064" y="81" font-size="12" fill="#2b2622" text-anchor="start" font-weight="700">推斷</text>
+<text x="1064" y="94" font-size="9.5" fill="#4a423a" text-anchor="start" font-weight="400">inferred + basis</text>
+<rect x="1170" y="68" width="16" height="16" rx="3" fill="#355e4b"/>
+<text x="1192" y="81" font-size="12" fill="#2b2622" text-anchor="start" font-weight="700">設</text>
+<text x="1192" y="94" font-size="9.5" fill="#4a423a" text-anchor="start" font-weight="400">dramatised · in-game</text>
+<text x="40" y="140" font-size="13" fill="#4a423a" text-anchor="start" font-weight="700">1 · 原檔與研究</text><text x="210" y="140" font-size="12" fill="#6a5f52" text-anchor="start" font-weight="400" font-style="italic">sources of truth</text>
+<g><rect x="40" y="152" width="250" height="84" rx="4" fill="#fffaf0" stroke="#a63a2a" stroke-width="1.6"/><rect x="40" y="152" width="250" height="5" fill="#a63a2a" opacity=".85"/><text x="54" y="174" font-size="14" font-weight="700" fill="#a63a2a">template.html</text><text x="54" y="186" font-size="12.5" fill="#4a423a">27 場 · 57 選項</text><text x="54" y="203" font-size="12.5" fill="#4a423a">文字 / 選項 / 路上事件（JS）</text></g>
+<g><rect x="310" y="152" width="180" height="84" rx="4" fill="#fbf3e6" stroke="#a63a2a" stroke-width="1.6"/><rect x="310" y="152" width="180" height="5" fill="#a63a2a" opacity=".85"/><text x="324" y="174" font-size="14" font-weight="700" fill="#a63a2a">index.html</text><text x="324" y="186" font-size="12.5" fill="#4a423a">已建置版</text><text x="324" y="203" font-size="12.5" fill="#4a423a">供 職貢圖 畫像取用</text></g>
+<g><rect x="510" y="152" width="250" height="84" rx="4" fill="#fffaf0" stroke="#a63a2a" stroke-width="1.6"/><rect x="510" y="152" width="250" height="5" fill="#a63a2a" opacity=".85"/><text x="524" y="174" font-size="14" font-weight="700" fill="#a63a2a">research/claims.json</text><text x="524" y="186" font-size="12.5" fill="#4a423a">據 / 推斷 / 設 · locator · cutoff</text><text x="524" y="203" font-size="12.5" fill="#4a423a">1793-09-14</text></g>
+<g><rect x="780" y="152" width="260" height="84" rx="4" fill="#f2ead9" stroke="#2b2622" stroke-width="1.6" stroke-dasharray="6 4"/><rect x="780" y="152" width="260" height="5" fill="#2b2622" opacity=".85"/><text x="794" y="174" font-size="14" font-weight="700" fill="#2b2622">cutoff 規則</text><text x="794" y="186" font-size="12.5" fill="#4a423a">場內 ≤ 1793-09-14</text><text x="794" y="203" font-size="12.5" fill="#4a423a">史註可回望 1816 / 1839–42</text></g>
+<text x="40" y="268" font-size="13" fill="#4a423a" text-anchor="start" font-weight="700">2 · 抽取與整理</text><text x="210" y="268" font-size="12" fill="#6a5f52" text-anchor="start" font-weight="400" font-style="italic">extract &amp; prepare</text>
+<g><rect x="40" y="280" width="330" height="84" rx="4" fill="#fffaf0" stroke="#8a6a1e" stroke-width="1.6"/><rect x="40" y="280" width="330" height="5" fill="#8a6a1e" opacity=".85"/><text x="54" y="302" font-size="14" font-weight="700" fill="#8a6a1e">tools/extract_godot_data.py</text><text x="54" y="314" font-size="12.5" fill="#4a423a">nodes / meta / map + 11 plates</text><text x="54" y="331" font-size="12.5" fill="#4a423a">及畫像；每次重跑覆寫</text></g>
+<g><rect x="390" y="280" width="240" height="84" rx="4" fill="#fffaf0" stroke="#8a6a1e" stroke-width="1.6"/><rect x="390" y="280" width="240" height="5" fill="#8a6a1e" opacity=".85"/><text x="404" y="302" font-size="14" font-weight="700" fill="#8a6a1e">tools/subset_font.py</text><text x="404" y="314" font-size="12.5" fill="#4a423a">23 MB → 12.6 MB</text><text x="404" y="331" font-size="12.5" fill="#4a423a">GB2312 + Big5 + 故事全文</text></g>
+<g><rect x="650" y="280" width="300" height="84" rx="4" fill="#fffaf0" stroke="#8a6a1e" stroke-width="1.6"/><rect x="650" y="280" width="300" height="5" fill="#8a6a1e" opacity=".85"/><text x="664" y="302" font-size="14" font-weight="700" fill="#8a6a1e">tools/pages/patch_wasi.py</text><text x="664" y="314" font-size="12.5" fill="#4a423a">把 gzip 解壓 shim</text><text x="664" y="331" font-size="12.5" fill="#4a423a">插進 index.html 一次</text></g>
+<path d="M165,236 L165,276" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M160,268 L165,276 L170,268 Z" fill="#2b2622"/>
+<path d="M400,194 L300,276" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M295,268 L300,276 L305,268 Z" fill="#2b2622"/>
+<path d="M635,236 L505,276" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M500,268 L505,276 L510,268 Z" fill="#2b2622"/>
+<text x="40" y="396" font-size="13" fill="#4a423a" text-anchor="start" font-weight="700">3 · 資料層</text><text x="210" y="396" font-size="12" fill="#6a5f52" text-anchor="start" font-weight="400" font-style="italic">godot/data &amp; assets</text>
+<g><rect x="40" y="408" width="200" height="84" rx="4" fill="#fffaf0" stroke="#2f5d84" stroke-width="1.6"/><rect x="40" y="408" width="200" height="5" fill="#2f5d84" opacity=".85"/><text x="54" y="430" font-size="14" font-weight="700" fill="#2f5d84">data/nodes.json</text><text x="54" y="442" font-size="12.5" fill="#4a423a">27 場 · 57 選項</text><text x="54" y="459" font-size="12.5" fill="#4a423a">中英雙語 · sim 對白</text></g>
+<g><rect x="250" y="408" width="210" height="84" rx="4" fill="#fffaf0" stroke="#2f5d84" stroke-width="1.6"/><rect x="250" y="408" width="210" height="5" fill="#2f5d84" opacity=".85"/><text x="264" y="430" font-size="14" font-weight="700" fill="#2f5d84">data/meta.json</text><text x="264" y="442" font-size="12.5" fill="#4a423a">面板 · 圖版 · 說明</text><text x="264" y="459" font-size="12.5" fill="#4a423a">參考 · 聲音 · 禮物</text></g>
+<g><rect x="470" y="408" width="180" height="84" rx="4" fill="#fffaf0" stroke="#2f5d84" stroke-width="1.6"/><rect x="470" y="408" width="180" height="5" fill="#2f5d84" opacity=".85"/><text x="484" y="430" font-size="14" font-weight="700" fill="#2f5d84">data/map.json</text><text x="484" y="442" font-size="12.5" fill="#4a423a">三路徑 · 9 城 · 10 標</text></g>
+<g><rect x="660" y="408" width="170" height="84" rx="4" fill="#fffaf0" stroke="#2f5d84" stroke-width="1.6"/><rect x="660" y="408" width="170" height="5" fill="#2f5d84" opacity=".85"/><text x="674" y="430" font-size="14" font-weight="700" fill="#2f5d84">assets/plates</text><text x="674" y="442" font-size="12.5" fill="#4a423a">11 圖版 + 畫像</text><text x="674" y="459" font-size="12.5" fill="#4a423a">jpg / svg</text></g>
+<g><rect x="840" y="408" width="200" height="84" rx="4" fill="#fffaf0" stroke="#2f5d84" stroke-width="1.6"/><rect x="840" y="408" width="200" height="5" fill="#2f5d84" opacity=".85"/><text x="854" y="430" font-size="14" font-weight="700" fill="#2f5d84">assets/fonts</text><text x="854" y="442" font-size="12.5" fill="#4a423a">ArialUnicode 子集</text><text x="854" y="459" font-size="12.5" fill="#4a423a">12.6 MB</text></g>
+<path d="M205,364 L150,404" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M145,396 L150,404 L155,396 Z" fill="#2b2622"/>
+<path d="M510,364 L480,404" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M475,396 L480,404 L485,396 Z" fill="#2b2622"/>
+<path d="M800,364 L760,404" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M755,396 L760,404 L765,396 Z" fill="#2b2622"/>
+<text x="40" y="528" font-size="13" fill="#4a423a" text-anchor="start" font-weight="700">4 · 執行時</text><text x="210" y="528" font-size="12" fill="#6a5f52" text-anchor="start" font-weight="400" font-style="italic">Godot 4.3 runtime</text>
+<rect x="40" y="540" width="980" height="190" rx="4" fill="#f7efdd" stroke="#2b2622" stroke-width="1.6"/>
+<g><rect x="58" y="566" width="300" height="146" rx="4" fill="#fffdf6" stroke="#a63a2a" stroke-width="1.6"/><rect x="58" y="566" width="300" height="5" fill="#a63a2a" opacity=".85"/><text x="72" y="588" font-size="14" font-weight="700" fill="#a63a2a">autoload Game · scripts/game.gd</text><text x="72" y="600" font-size="12.5" fill="#4a423a">數值 · 選項 · 三條路 · 期限 52 日</text><text x="72" y="617" font-size="12.5" fill="#4a423a">自由作答：語氣 → 反應 → 接回</text><text x="72" y="634" font-size="12.5" fill="#4a423a">結局算術 185 / 140 / 95</text><text x="72" y="651" font-size="12.5" fill="#4a423a">scripts/lines.gd：語氣、橋句、御帳回話</text></g>
+<g><rect x="374" y="566" width="320" height="146" rx="4" fill="#fffdf6" stroke="#355e4b" stroke-width="1.6"/><rect x="374" y="566" width="320" height="5" fill="#355e4b" opacity=".85"/><text x="388" y="588" font-size="14" font-weight="700" fill="#355e4b">scripts/main.gd · 舞台</text><text x="388" y="600" font-size="12.5" fill="#4a423a">封印 · 日數 · 畫像 · 地圖 · 四條數值</text><text x="388" y="617" font-size="12.5" fill="#4a423a">圖版 + 說明 · 正文 · 參考彈窗</text><text x="388" y="634" font-size="12.5" fill="#4a423a">選項（含 1–9 鍵）· 自由作答格</text><text x="388" y="651" font-size="12.5" fill="#4a423a">map_view.gd · plate_view.gd</text></g>
+<g><rect x="704" y="566" width="300" height="146" rx="4" fill="#fffdf6" stroke="#8a6a1e" stroke-width="1.6"/><rect x="704" y="566" width="300" height="5" fill="#8a6a1e" opacity=".85"/><text x="718" y="588" font-size="14" font-weight="700" fill="#8a6a1e">voice.gd · sound.gd</text><text x="718" y="600" font-size="12.5" fill="#4a423a">voice：句句等聲——字幕跟住聲音</text><text x="718" y="617" font-size="12.5" fill="#4a423a">tts_server.py（本機）或 ?voice=</text><text x="718" y="634" font-size="12.5" fill="#4a423a">sound：鐘 · 點擊 · 銅錢 · 鑼 · 浪 · 市</text><text x="718" y="651" font-size="12.5" fill="#4a423a">全部即時合成，無音檔</text></g>
+<path d="M140,492 L140,536" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M135,528 L140,536 L145,528 Z" fill="#2b2622"/>
+<path d="M560,492 L520,536" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M515,528 L520,536 L525,528 Z" fill="#2b2622"/>
+<path d="M930,492 L880,536" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M875,528 L880,536 L885,528 Z" fill="#2b2622"/>
+<text x="40" y="768" font-size="13" fill="#4a423a" text-anchor="start" font-weight="700">5 · 交付</text><text x="210" y="768" font-size="12" fill="#6a5f52" text-anchor="start" font-weight="400" font-style="italic">build &amp; deploy</text>
+<g><rect x="40" y="780" width="290" height="96" rx="4" fill="#fffaf0" stroke="#4a423a" stroke-width="1.6"/><rect x="40" y="780" width="290" height="5" fill="#4a423a" opacity=".85"/><text x="54" y="802" font-size="14" font-weight="700" fill="#4a423a">tools/build_pages.sh</text><text x="54" y="814" font-size="12.5" fill="#4a423a">--export-release Web</text><text x="54" y="831" font-size="12.5" fill="#4a423a">wasm → gzip（34 MB → 8 MB）</text><text x="54" y="848" font-size="12.5" fill="#4a423a">copy worker + headers + shim</text></g>
+<g><rect x="350" y="780" width="300" height="96" rx="4" fill="#fffaf0" stroke="#4a423a" stroke-width="1.6"/><rect x="350" y="780" width="300" height="5" fill="#4a423a" opacity=".85"/><text x="364" y="802" font-size="14" font-weight="700" fill="#4a423a">godot/build/pages</text><text x="364" y="814" font-size="12.5" fill="#4a423a">index.html + shim · index.pck 21.7 MB</text><text x="364" y="831" font-size="12.5" fill="#4a423a">index.wasm.gz 8 MB · _worker.js</text><text x="364" y="848" font-size="12.5" fill="#4a423a">每個檔 &lt; 25 MiB（Cloudflare 限制）</text></g>
+<g><rect x="670" y="780" width="370" height="96" rx="4" fill="#fffaf0" stroke="#a63a2a" stroke-width="1.6"/><rect x="670" y="780" width="370" height="5" fill="#a63a2a" opacity=".85"/><text x="684" y="802" font-size="14" font-weight="700" fill="#a63a2a">Cloudflare Pages</text><text x="684" y="814" font-size="12.5" fill="#4a423a">wrangler pages deploy --project-name blue-vase</text><text x="684" y="831" font-size="12.5" fill="#4a423a">Worker：/index.wasm → wasm.gz（Content-Type: wasm）</text></g>
+<text x="40" y="900" font-size="13" fill="#a63a2a" text-anchor="start" font-weight="700">https://blue-vase.pages.dev</text>
+<text x="40" y="916" font-size="11" fill="#4a423a" text-anchor="start" font-weight="400">公眾可玩 · 無需登入 · 深層連結 ?goto=endB&amp;lang=zh</text>
+<path d="M185,730 L185,776" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M180,768 L185,776 L190,768 Z" fill="#2b2622"/>
+<path d="M335,828 L346,828" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M341,820 L346,828 L351,820 Z" fill="#2b2622"/>
+<path d="M655,828 L666,828" fill="none" stroke="#2b2622" stroke-width="1.4"/><path d="M661,820 L666,828 L671,820 Z" fill="#2b2622"/>
+<rect x="1080" y="188" width="214" height="640" rx="4" fill="#fbf6e8" stroke="#4a423a" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1092" y="212" font-size="13" fill="#2b2622" text-anchor="start" font-weight="700">測試守門 · gates</text>
+<g><rect x="1092" y="228" width="190" height="106.5" rx="4" fill="#fffdf6" stroke="#2f5d84" stroke-width="1.6"/><rect x="1092" y="228" width="190" height="5" fill="#2f5d84" opacity=".85"/><text x="1106" y="250" font-size="14" font-weight="700" fill="#2f5d84">pytest · 28</text><text x="1106" y="262" font-size="12.5" fill="#4a423a">史料邊界 14：據 需 locator</text><text x="1106" y="279" font-size="12.5" fill="#4a423a">推斷需 basis；設 不入史註</text><text x="1106" y="296" font-size="12.5" fill="#4a423a">cutoff：場內不得 &gt;1793</text><text x="1106" y="313" font-size="12.5" fill="#4a423a">抽取器 8：資料與 template 同步</text><text x="1106" y="330" font-size="12.5" fill="#4a423a">交付 6：25 MiB、wasm.gz、shim</text></g>
+<g><rect x="1092" y="350.5" width="190" height="90.0" rx="4" fill="#fffdf6" stroke="#2f5d84" stroke-width="1.6"/><rect x="1092" y="350.5" width="190" height="5" fill="#2f5d84" opacity=".85"/><text x="1106" y="372.5" font-size="14" font-weight="700" fill="#2f5d84">vitest · 10</text><text x="1106" y="384" font-size="12.5" fill="#4a423a">Worker 25 MiB 繞道</text><text x="1106" y="401" font-size="12.5" fill="#4a423a">shim 只插一次</text><text x="1106" y="418" font-size="12.5" fill="#4a423a">雙語資料完整性</text><text x="1106" y="435" font-size="12.5" fill="#4a423a">部署資料夾預算</text></g>
+<g><rect x="1092" y="456.5" width="190" height="90.0" rx="4" fill="#fffdf6" stroke="#2f5d84" stroke-width="1.6"/><rect x="1092" y="456.5" width="190" height="5" fill="#2f5d84" opacity=".85"/><text x="1106" y="478.5" font-size="14" font-weight="700" fill="#2f5d84">Playwright · 6</text><text x="1106" y="490" font-size="12.5" fill="#4a423a">零 console error</text><text x="1106" y="507" font-size="12.5" fill="#4a423a">鍵盤 1–9 推進</text><text x="1106" y="524" font-size="12.5" fill="#4a423a">走到廣州 · 中文切換</text><text x="1106" y="541" font-size="12.5" fill="#4a423a">結局史註可回望 1816</text></g>
+<g><rect x="1092" y="562.5" width="190" height="90.0" rx="4" fill="#fffdf6" stroke="#2f5d84" stroke-width="1.6"/><rect x="1092" y="562.5" width="190" height="5" fill="#2f5d84" opacity=".85"/><text x="1106" y="584.5" font-size="14" font-weight="700" fill="#2f5d84">godot selftest</text><text x="1106" y="596" font-size="12.5" fill="#4a423a">27 場走訪 · 57 選項</text><text x="1106" y="613" font-size="12.5" fill="#4a423a">結局四帶 · 語氣判讀</text><text x="1106" y="630" font-size="12.5" fill="#4a423a">海／陸兩路到 Dagu</text><text x="1106" y="647" font-size="12.5" fill="#4a423a">答案接回 · 禮物 · 死亡</text></g>
+<path d="M1076,330 L1046,330" fill="none" stroke="#2f5d84" stroke-width="1.4" stroke-dasharray="5 4"/><path d="M1041,322 L1046,330 L1051,322 Z" fill="#2f5d84"/>
+<path d="M1076,520 L1046,520" fill="none" stroke="#2f5d84" stroke-width="1.4" stroke-dasharray="5 4"/><path d="M1041,512 L1046,520 L1051,512 Z" fill="#2f5d84"/>
+<path d="M1076,700 L1046,700" fill="none" stroke="#2f5d84" stroke-width="1.4" stroke-dasharray="5 4"/><path d="M1041,692 L1046,700 L1051,692 Z" fill="#2f5d84"/>
+<text x="40" y="948" font-size="12" fill="#4a423a" text-anchor="start" font-weight="400" font-style="italic">回饋迴路：測試紅燈 → 修資料或程式 → build_pages.sh → 重新部署。資料由 template.html 重抽，不手抄；史註與場內文字由 cutoff 測試分開。</text>
+</svg>
+</main>
+<footer>
+  生成：<code>python3 tools/make_architecture.py</code>（本檔為純 SVG，無外部依賴，可直接列印）。
+  五個帶：原檔 → 抽取 → 資料 → 執行時 → 交付；右欄是四套自動化測試，虛線指向它守住的層。
+</footer>
+</body>
+</html>

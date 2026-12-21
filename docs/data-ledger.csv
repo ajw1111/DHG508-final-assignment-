@@ -1,0 +1,119 @@
+date,kind,id,english,chinese,detail
+2026-10-27,constant,silver,"Silver in taels, 0–20000; the bar is full at 1200",紋銀，0–20000；進度條以 1200 為滿,500
+2026-10-27,constant,face,"Face, 0–100",面子，0–100,50
+2026-10-27,constant,favor,"Imperial favour, 0–100",聖眷，0–100,10
+2026-10-27,constant,health,"Health, 0–100; at 0 the journey ends at `dead`",體力，0–100；到 0 即入 dead 結局,100
+2026-10-27,constant,day,The game opens on Day 1,由第 1 日開始,1
+2026-10-27,constant,DEADLINE,The audience must happen before Day 52,第 52 日前須抵熱河覲見,52
+2026-10-27,constant,silverAboard,Share of silver carried aboard (1 / 0.5 / 0),上船銀兩比例（1／0.5／0）,1
+2026-10-27,constant,provisions,Provisions 0–2; wounds scaled by 1 / 0.75 / 0.5,糧秣 0–2；受傷乘 1／0.75／0.5,0
+2026-10-27,constant,muskets,Six muskets: they stop the bandits on the land roads,六桿火槍：陸路遇盜時震懾,false
+2026-10-27,constant,spares,Spare canvas: it softens the storm at sea,備帆：海路風浪減傷,false
+2026-10-27,constant,route,Which road north: sea / canal / mule,北上路線：sea／canal／mule,null
+2026-10-27,constant,centrepiece,The gift carried to the throne: vase / telescope / porcelain / airpump,御前主件：vase／telescope／porcelain／airpump,null
+2026-10-27,constant,kowtow,How far you kneel: full / knee / compromise,叩頭方式：full／knee／compromise,null
+2026-10-27,constant,coached,Whether Poirot drilled you in court ceremony,有否受蒲若神父禮儀訓練,false
+2026-10-27,gift,vase,Blue Glass Vase 藍玻璃瓶,藍玻璃瓶,initial
+2026-10-27,gift,telescope,Astronomical Telescope 天文望遠鏡,天文望遠鏡,initial
+2026-10-27,gift,clock,London Bracket Clock 倫敦座鐘,倫敦座鐘,initial
+2026-10-27,gift,snuffbox,Silver Snuffbox 銀鼻煙盒,銀鼻煙盒,initial
+2026-10-27,gift,porcelain,Wedgwood Porcelain 威基伍德瓷,威基伍德瓷器,initial
+2026-10-27,gift,airpump,Model Air-Pump 抽氣機模型,抽氣機模型,initial
+2026-10-27,scene,intro,"Prologue · London, 1792",序 · 倫敦,template.html · 2026-10-27
+2026-10-27,choice,intro#1,Present the petition at the Court of St James's,向聖詹姆士宮呈上請願書,cost=; diff=; next=royalCourt
+2026-11-03,scene,royalCourt,I. St James's Palace,一 · 聖詹姆士宮,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,royalCourt#1,Request the King's own letter to the Emperor,請求英王親筆致中國皇帝的國書,"cost=; diff=face +12, day +2; next=countinghouse"
+2026-11-03,choice,royalCourt#2,Ask Dundas to put your name on the embassy list,請鄧達斯把你列入使團名冊,"cost=; diff=face +4, day +3; next=countinghouse"
+2026-11-03,choice,royalCourt#3,Praise the Queen instead — the King defers to her,轉而頌揚王后——英王最聽王后之言,"cost=20 taels; diff=face +6, day +2; next=countinghouse"
+2026-11-03,scene,countinghouse,II bis. The Counting-House,二之一 · 等候公文,index.html · 2026-11-03
+2026-11-03,choice,countinghouse#1,Go to Leadenhall Street and be examined by the directors,前往律倫街，在董事面前受審,cost=; diff=face +4; next=eic
+2026-11-03,choice,countinghouse#2,Ask Dundas for a letter of credit against the King's letter,請鄧達斯以國書作信用狀,"cost=; diff=face +2, favor +4; next=eic"
+2026-11-03,choice,countinghouse#3,"Buy your own passage outright, and owe nobody but the sea",自掏腰包買船位——不欠公司，不欠使團，不欠任何人,"cost=; diff=face +8, day +2; next=eic"
+2026-10-27,scene,eic,II. East India House,二 · 東印度公司,template.html · 2026-10-27
+2026-10-27,choice,eic#1,Carry the Company's cargo north — their terms,替公司押運北去之貨——照其條款,"cost=; diff=silver +200, face -2, day +1; next=passage"
+2026-10-27,choice,eic#2,Fund the whole venture yourself — answer to no one,全部自資——不受命於人,"cost=; diff=face +10, day +1; next=passage"
+2026-10-27,choice,eic#3,"Offer them first sight of the blue vase, after the Emperor",獻議：皇帝之後，公司先鑑賞藍瓶,"cost=; diff=face +5, day +1; next=passage"
+2026-10-27,scene,passage,III. The Long Passage,三 · 遠航,template.html · 2026-10-27
+2026-10-27,choice,passage#1,Keep a journal of the passage,把航程逐日記下,"cost=; diff=face +4, day +6; next=canton"
+2026-10-27,choice,passage#2,Learn trade pidgin from the Lascar sailors,跟拉斯卡水手學洋涇濱語,"cost=; diff=face +6, day +6; next=canton"
+2026-10-27,choice,passage#3,Cards with the officers — stake 100 taels,同軍官賭牌——注一百両,cost=100 taels; diff=; next=canton
+2026-11-03,scene,canton,IV. The Thirteen Factories — Market Day,四 · 十三行 · 行市,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,canton#1,Turn a quick trade on the woolen bales,把呢絨包快價脫手,cost=; diff=day +2; next=canton
+2026-11-03,choice,canton#2,Dine with the Danish factor for gossip — 15 taels,與丹國領事宴敘——十五両,"cost=15 taels; diff=face +6, day +1; next=canton"
+2026-11-03,choice,canton#3,Buy a tip on the tea sample from the comprador's boy,向買辦的小夥計買一個茶樣的門路,cost=; diff=; next=None
+2026-11-03,choice,canton#4,"Promenade the quay — flags, junks, the city wall",碼頭散步——看旗、看船、看城牆,"cost=; diff=face +2, day +1; next=canton"
+2026-11-03,choice,canton#5,Proceed to the Viceroy's yamen with Master Punqua,隨潘啟官赴總督衙門,cost=; diff=day +1; next=viceroy
+2026-11-03,scene,viceroy,V. The Viceroy's Yamen,五 · 總督衙門,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,viceroy#1,Pay for the province's poor — 150 taels,捐一百五十両，由潘啟官用廣東話譯上,"cost=150 taels; diff=face +5, favor +8, day +4; next=route"
+2026-11-03,choice,viceroy#2,Offer the London clock instead,改送倫敦座鐘，由潘啟官譯上,"cost=; diff=face +8, favor +5, day +6; next=route"
+2026-11-03,choice,viceroy#3,"Refuse: trade is trade, alms are alms",拒絕。潘啟官照實譯畀總督,"cost=; diff=face -15, favor -5, day +10; next=route"
+2026-10-27,scene,route,VI. Choosing the Northern Road,六 · 北上之路,template.html · 2026-10-27
+2026-10-27,choice,route#1,By sea to Tientsin (5 days) — 80 taels chartered,海路赴天津（五日）——賃船八十両,"cost=; diff=silver -80, health -6, day +5; next=wharf1"
+2026-10-27,choice,route#2,By Grand Canal barge (14 days) — 40 taels,運河糧船（十四日）——四十両,"cost=; diff=silver -40, health +4, day +14; next=wharf1"
+2026-10-27,choice,route#3,Overland by mule train (20 days) — 25 taels,陸路騾隊（二十日）——二十五両,"cost=; diff=silver -25, health -10, day +20; next=wharf1"
+2026-11-03,scene,wharf1,XIV. Loading at the Anchorage,十四 · 錨地裝載,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,wharf1#1,All of it aboard — 500 taels in the ship's safe,全數上船——五百両入船上鐵櫃,cost=; diff=; next=wharf2
+2026-11-03,choice,wharf1#2,"Half aboard, half in Punqua's godown",一半上船，一半存潘家貨倉,cost=; diff=; next=wharf2
+2026-11-03,choice,wharf1#3,Bank everything with Punqua — 25 taels commission,全數寄存潘啟官處——佣金二十五両,cost=25 taels; diff=; next=wharf2
+2026-11-03,choice,wharf1#4,Bow to Lord Macartney — ask him to carry your petition,向馬戛爾尼勳爵行禮——請他代遞呈文,cost=; diff=face +4; next=macartneyQuay
+2026-11-03,choice,wharf1#5,Hire a lighter to run the tide after dark,花錢僱一條舢板趁夜趕潮,cost=; diff=; next=None
+2026-10-27,scene,wharf2,XV. The Larder,十五 · 糧秣,template.html · 2026-10-27
+2026-10-27,choice,wharf2#1,"Fresh greens, lime juice, live fowl — 40 taels",鮮菜、檸檬汁、活雞——四十両,cost=40 taels; diff=health +5; next=wharf3
+2026-10-27,choice,wharf2#2,Ship's biscuit and salt fish — 15 taels,船餅與鹹魚——十五両,cost=15 taels; diff=; next=wharf3
+2026-10-27,choice,wharf2#3,Trust to river markets and luck,全凭沿岸市集與運氣,cost=; diff=; next=wharf3
+2026-11-03,scene,macartneyQuay,XIV bis. The Ambassador's Word,十四之一 · 大使一句話,index.html · 2026-11-03
+2026-11-03,choice,macartneyQuay#1,Bow low and thank him — say nothing more,深深一拜，道謝而已，不再多言,cost=; diff=face +3; next=wharf2
+2026-11-03,choice,macartneyQuay#2,Ask him to sign beside your name — and say what you will give the Emperor,請他在呈文上連署——並說出你打算給皇帝甚麼,"cost=; diff=face +6, favor -2; next=wharf2"
+2026-11-03,scene,wharf3,XVI. Arms and Spares,十六 · 器械備件,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,wharf3#1,Six muskets and a keg of powder — 50 taels,六桿火槍、一桶火藥——五十両,cost=50 taels; diff=face +5; next=route → sea:castoffSea · canal:castoffCanal · mule:castoffMule
+2026-11-03,choice,wharf3#2,"Spare spars, canvas and cordage — 30 taels",備桅、帆布、繩索——三十両,cost=30 taels; diff=; next=route → sea:castoffSea · canal:castoffCanal · mule:castoffMule
+2026-11-03,choice,wharf3#3,Neither — silver is also ballast,都罷了——銀子也是壓艙之物,cost=; diff=; next=route → sea:castoffSea · canal:castoffCanal · mule:castoffMule
+2026-10-27,scene,castoffSea,XVII. Cast Off,十七 · 解纜,template.html · 2026-10-27
+2026-10-27,choice,castoffSea#1,Make sail,揚帆,cost=; diff=; next=journeyAuto
+2026-10-27,scene,castoffCanal,XIV. Cast Off,十四 · 解纜,template.html · 2026-10-27
+2026-10-27,choice,castoffCanal#1,Cast off the spring line,解纜啟閘,cost=; diff=; next=journeyAuto
+2026-10-27,scene,castoffMule,XVII. The First Milestone,十七 · 首程,template.html · 2026-10-27
+2026-10-27,choice,castoffMule#1,Take the first milestone,啟程第一程,cost=; diff=; next=journeyAuto
+2026-11-03,scene,dagu,VII. The Dagu Roads · Imperial Commissary,七 · 大沽查貢,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,dagu#1,The Blue Glass Vase — the colour of sea-porcelain,藍玻璃瓶——海瓷之色,cost=; diff=favor +14; next=peking
+2026-11-03,choice,dagu#2,The Astronomical Telescope — instruments of heaven,天文望遠鏡——觀天之器,"cost=; diff=face +4, favor +10; next=peking"
+2026-11-03,choice,dagu#3,The Wedgwood Porcelain — 'so the Emperor may compare',威基伍德瓷器——供聖上比較,"cost=; diff=face +8, favor +5; next=peking"
+2026-11-03,choice,dagu#4,Pay the pilot to slip the forts after dark,買通領港，趁夜避過炮臺,cost=; diff=; next=None
+2026-11-03,choice,dagu#5,The Model Air-Pump — a demonstration of science,抽氣機模型——格致之演示,cost=; diff=favor +8; next=peking
+2026-11-03,scene,peking,VIII. Peking · The Interpreter's Lesson,八 · 京師傳譯,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,peking#1,Engage Father Poirot for days of etiquette coaching — 50 taels,延蒲若神父習儀三日——五十両,"cost=50 taels; diff=face +12, day +3; next=kowtow"
+2026-11-03,choice,peking#2,Trust your natural bearing,全凭本色,cost=; diff=; next=kowtow
+2026-11-03,scene,kowtow,IX. The Question of the Kowtow,九 · 叩頭之爭,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,kowtow#1,"Perform the full kowtow — three kneelings, nine prostrations",行三跪九叩全禮,"cost=; diff=face -25, favor +22; next=chengde"
+2026-11-03,choice,kowtow#2,"Kneel on one knee, as before your own sovereign",單膝下跪——如見本國君主,"cost=; diff=face +18, favor +2; next=chengde"
+2026-11-03,choice,kowtow#3,Kneel on both knees as to your own king — no prostrations,雙膝跪而不叩——折衷成禮,"cost=; diff=face +4, favor +12; next=chengde"
+2026-11-03,choice,kowtow#4,Refuse the prostration — as Macartney's embassy did,拒不行叩首——如馬戛爾尼使團所為,"cost=; diff=face +26, favor -10; next=chengde"
+2026-10-27,scene,chengde,X. Ch'eng-te · The Mountain Resort,十 · 熱河避暑山莊,template.html · 2026-10-27
+2026-10-27,choice,chengde#1,Enter the tent,入御帳,cost=; diff=; next=aud1
+2026-11-03,scene,aud1,XI. The Audience · First Words,十一 · 御前初對,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,aud1#1,Thank him in English; let Poirot put it into Mandarin,用英文稱謝，由蒲若譯成普通話,"cost=; diff=face +2, favor +10; next=aud2"
+2026-11-03,choice,aud1#2,"Say only: Harlow, of London, merchant",只說：哈洛，倫敦商人,"cost=; diff=face +6, favor +4; next=aud2"
+2026-11-03,choice,aud1#3,Ask that your King's letter be read now,請即宣讀英王國書,"cost=; diff=face +10, favor -4; next=aud2"
+2026-11-03,choice,aud1#4,"Offer him the astronomer’s telescope, and speak of the heavens",獻上天文望遠鏡，並談起天上之事,"cost=; diff=face +2, favor +6; next=aud2"
+2026-11-03,choice,aud1#5,"Say nothing, and wait for the Emperor to speak first",不語，先等皇帝開口,"cost=; diff=face +8, favor +8; next=aud2"
+2026-10-27,scene,aud2,XII. The Emperor's Question,十二 · 聖問,template.html · 2026-10-27
+2026-10-27,choice,aud2#1,"Describe England's fleets, looms and instruments with pride",用英文誇言船堅砲利，由蒲若譯上,"cost=; diff=face +12, favor -6; next=aud3"
+2026-10-27,choice,aud2#2,Answer humbly: a small island that admires the Empire,用英文謙對：蕞爾島國，仰慕天朝,"cost=; diff=face -4, favor +12; next=aud3"
+2026-10-27,choice,aud2#3,Speak plainly of equal trade,用英文直言等價互市,"cost=; diff=face +8, favor -4; next=aud3"
+2026-10-27,scene,aud3,XIII. The Presentation of the Vase,十三 · 進呈藍瓶,template.html · 2026-10-27
+2026-10-27,choice,aud3#1,Kneel and raise the vase above your head,跪捧貢品，雙手過頂,"cost=; diff=face -4, favor +12; next=ending"
+2026-10-27,choice,aud3#2,Stand and hand the vase directly,立而親手奉上，直視天顏,"cost=; diff=face +14, favor -6; next=ending"
+2026-10-27,choice,aud3#3,Set the vase down and explain its craft,置瓶於御座之前，詳陳其製,"cost=; diff=face +4, favor +6; next=ending"
+2026-10-27,scene,ending,Epilogue · 結局,天命,template.html · 2026-10-27
+2026-10-27,choice,ending#1,Hear the Emperor's verdict,恭聽聖裁,cost=; diff=; next=expr: NODES.ending._next;
+2026-11-03,scene,endA,Ending — The Vase Pleases the Dragon Throne,結局 · 藍瓶動聖顏,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,endA#1,Return to the beginning,從頭再來,cost=; diff=; next=restart
+2026-11-03,scene,endB,Ending — The Jade Sceptre and the Polite Refusal,結局 · 玉如意,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,endB#1,Return to the beginning,從頭再來,cost=; diff=; next=restart
+2026-11-03,scene,endC,Ending — Dismissed with Courtesy,結局 · 禮送出境,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,endC#1,Return to the beginning,從頭再來,cost=; diff=; next=restart
+2026-11-03,scene,endD,Ending — The Barbarian Who Lost Face,結局 · 失面之夷,index.html · revised 2026-11-03 / 2026-11-25
+2026-11-03,choice,endD#1,Return to the beginning,從頭再來,cost=; diff=; next=restart
+2026-10-27,scene,dead,Ending — Buried Under the Willows,結局 · 客死途中,template.html · 2026-10-27
+2026-10-27,choice,dead#1,Return to the beginning,從頭再來,cost=; diff=; next=restart
+2026-10-27,scene,restart,,,template.html · 2026-10-27
